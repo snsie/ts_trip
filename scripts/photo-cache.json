@@ -1,0 +1,122 @@
+{
+  "scotland": {
+    "src": "/assets/scotland.webp",
+    "small": "/assets/scotland-small.webp",
+    "alt": "Edinburgh Castle above the greenery of Princes Street Gardens",
+    "author": "Kim Traynor",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Princes_Street_Gardens.jpg",
+    "title": "Edinburgh Castle from Princes Street Gardens.jpg"
+  },
+  "scotland-quiet": {
+    "src": "/assets/scotland-quiet.webp",
+    "small": null,
+    "alt": "The stone walls of Craigmillar Castle",
+    "author": "Photograph by Stuart Yeates, from en:Flickr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Craigmillar_Castle.jpg",
+    "title": "Craigmillar Castle.jpg"
+  },
+  "england": {
+    "src": "/assets/england.webp",
+    "small": "/assets/england-small.webp",
+    "alt": "Tower Bridge crossing the River Thames",
+    "author": "Fuzzypiggy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "title": "Tower Bridge at Dawn.jpg"
+  },
+  "england-quiet": {
+    "src": "/assets/england-quiet.webp",
+    "small": null,
+    "alt": "The exterior of Leighton House",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Casa_de_Leighton,_Londres,_Inglaterra,_2022-11-26,_DD_40.jpg",
+    "title": "Casa de Leighton, Londres, Inglaterra, 2022-11-26, DD 40.jpg"
+  },
+  "switzerland": {
+    "src": "/assets/switzerland.webp",
+    "small": "/assets/switzerland-small.webp",
+    "alt": "Interlaken and the two lakes viewed from Harder Kulm",
+    "author": "Pierre-Selim Huard",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:View_of_Interlaken_from_Harder_Kulm_2023-07-20_10-29-55.jpg",
+    "title": "View of Interlaken from Harder Kulm 2023-07-20 10-29-55.jpg"
+  },
+  "switzerland-quiet": {
+    "src": "/assets/switzerland-quiet.webp",
+    "small": null,
+    "alt": "White water cascading over wooded rock at Giessbach Falls",
+    "author": "marsupium photography",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Giessbach_Falls_(9396247522).jpg",
+    "title": "Giessbach Falls (9396247522).jpg"
+  },
+  "czechia": {
+    "src": "/assets/czechia.webp",
+    "small": "/assets/czechia-small.webp",
+    "alt": "The stone arches of Charles Bridge below Prague Castle and St. Vitus Cathedral",
+    "author": "Mattsjc",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Prague_Castle_and_Charles_Bridge_over_Vltava.jpg",
+    "title": "Prague Castle and Charles Bridge over Vltava.jpg"
+  },
+  "czechia-quiet": {
+    "src": "/assets/czechia-quiet.webp",
+    "small": null,
+    "alt": "Sculpture and formal planting on a terrace of Vrtba Garden, Prague",
+    "author": "Juan de Vojníkov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Vrtbovsk%C3%A1_zahrada,_dekorace_druh%C3%A9ho_parteru.JPG",
+    "title": "Vrtbovská zahrada, dekorace druhého parteru.JPG"
+  },
+  "poland": {
+    "src": "/assets/poland.webp",
+    "small": "/assets/poland-small.webp",
+    "alt": "The arched Cloth Hall on Kraków’s Main Market Square",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:20200516_Sukiennice_w_Krakowie_0909_9963.jpg",
+    "title": "20200516 Sukiennice w Krakowie 0909 9963.jpg"
+  },
+  "poland-quiet": {
+    "src": "/assets/poland-quiet.webp",
+    "small": null,
+    "alt": "Tyniec Abbey above the Vistula",
+    "author": "Denrike",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:2024_Opactwo_Benedyktyn%C3%B3w_w_Ty%C5%84cu_4.jpg",
+    "title": "2024 Opactwo Benedyktynów w Tyńcu 4.jpg"
+  },
+  "italy": {
+    "src": "/assets/italy.webp",
+    "small": "/assets/italy-small.webp",
+    "alt": "The arched exterior of the Colosseum in Rome",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "title": "Colosseo 2020.jpg"
+  },
+  "italy-quiet": {
+    "src": "/assets/italy-quiet.webp",
+    "small": null,
+    "alt": "Roman aqueduct arches in the Park of the Aqueducts",
+    "author": "Maurizio Moro5153",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "https://commons.wikimedia.org/wiki/File:Parco_degli_Acquedotti_Roma.jpg",
+    "title": "Parco degli Acquedotti Roma.jpg"
+  }
+}

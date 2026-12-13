@@ -1,0 +1,159 @@
+﻿
+const destinations = await fetch('/assets/trip.json').then(response => response.json());
+const segment = location.pathname.split('/')[1].replace(/\.html$/, '');
+const destination = destinations.find(stop => stop.id === segment);
+const tripMap = segment === 'map';
+const mapPage = destination || tripMap;
+const app = document.querySelector('#app');
+const esc = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const icon = name => '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ({
+  map:'<path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16M15 5v16"/>',
+  pin:'<path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/>',
+  compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
+  calendar:'<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 3v5m8-5v5M4 11h16"/>'
+})[name] + '</svg>';
+const href = stop => '/' + stop.id + '/';
+const cardId = item => 'place-' + item.rank;
+const credit = photo => '<a href="' + esc(photo.credit) + '" target="_blank" rel="noopener">' + esc(photo.author) + '</a> · ' + (photo.licenseUrl ? '<a href="' + esc(photo.licenseUrl) + '">' + esc(photo.license) + '</a>' : esc(photo.license)) + ' · resized';
+const image = (photo, eager = false, card = false) => photo ? '<img src="' + esc(card && photo.small || photo.src) + '" alt="' + esc(photo.alt) + '" ' + (eager ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">' : '';
+const badge = item => (item.quiet ? '<span class="badge quiet">◇ Quieter pick</span>' : '') + (item.dayTrip ? '<span class="badge excursion">Day trip</span>' : '');
+const decorate = text => esc(text).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+const navigation = destinations.map(stop => '<a href="' + href(stop) + '" ' + (stop === destination ? 'aria-current="page"' : '') + '>' + stop.city + '</a>').join('');
+document.title = (destination ? destination.city + ', ' + destination.country + ' | ' : tripMap ? 'Trip Map | ' : '') + 'Edinburgh to Rome';
+document.querySelector('header').innerHTML = '<div class="nav wrap"><a class="brand" href="/">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><nav aria-label="Main navigation"><details class="menu"><summary>Destinations <span aria-hidden="true">⌄</span></summary><div>' + navigation + '</div></details><a class="nav-map" href="/map/" ' + (tripMap ? 'aria-current="page"' : '') + '>' + icon('map') + ' Trip map</a></nav></div>';
+document.querySelector('footer').innerHTML = '<div class="wrap footer-top"><a class="brand" href="/">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><p>April–May 2027</p><a href="/map/">Trip map</a></div><div class="wrap"><details class="credits"><summary>Photography credits</summary><ul>' + destinations.flatMap(stop => [stop.hero, stop.quietPhoto].filter(Boolean)).map(photo => '<li>' + esc(photo.title) + ' · ' + credit(photo) + '</li>').join('') + '</ul></details></div>';
+
+function hero(stop) {
+  return '<section class="hero ' + (stop ? 'local-hero' : 'home-hero') + '">' + image((stop || destinations[0]).hero, true) +
+    '<div class="hero-shade"></div><div class="wrap hero-copy">' +
+    (stop ? '<p class="eyebrow">' + stop.country + ' <span> / </span> April–May 2027</p><h1>' + stop.city + '</h1><p class="hero-intro">' + stop.intro + '</p><div class="hero-actions"><a class="button primary" href="#recommendations">Explore the guide</a><a class="button ghost" href="#local-map">' + icon('map') + ' Local map</a></div>' :
+      '<p class="eyebrow"><span></span> A SPRING JOURNEY THROUGH EUROPE</p><h1>Edinburgh <em>to</em><br> Rome</h1><p class="hero-intro">Six destinations, from Scotland’s capital to the heart of Italy. Explore 60 places to visit along the way.</p><div class="hero-actions"><a class="button primary" href="#destinations">Explore destinations</a><a class="button ghost" href="/map/">' + icon('map') + ' Open trip map</a></div>') +
+    '</div><span class="photo-tag">' + icon('pin') + ' ' + (stop || destinations[0]).city + ', ' + (stop || destinations[0]).country + '</span></section>';
+}
+function home() {
+  return hero() + '<div class="trip-summary wrap"><span>' + icon('calendar') + ' April–May 2027</span><span>' + icon('pin') + ' 6 destinations</span><span>' + icon('compass') + ' 60 recommendations</span></div>' +
+    '<section id="destinations" class="wrap destination-section"><div class="section-heading"><div><p class="eyebrow">THE ROUTE</p><h2>Explore the destinations</h2></div><p>Follow the trip in order, or choose a city to see what’s nearby.</p></div><div class="destination-grid">' +
+      destinations.map(stop => '<a class="destination-card" href="' + href(stop) + '">' + image(stop.hero, false, true) + '<div class="destination-shade"></div><div class="destination-caption"><span>' + stop.country + '</span><h3>' + stop.city + '</h3></div></a>').join('') +
+    '</div></section><section class="map-banner wrap"><div><p class="eyebrow">PLAN TOGETHER</p><h2>See the whole trip on a map</h2><p>Find places close to each other and see which outings take you beyond the city.</p></div><a class="button primary" href="/map/">' + icon('map') + ' Open trip map</a></section>';
+}
+function mapPanel() {
+  return '<div id="map-panel" tabindex="-1" role="region" aria-label="' + (destination ? destination.city : 'Full trip') + ' interactive map"></div><p class="map-note">◇ Quieter pick <span>·</span> Numbered pins match the guide rankings.</p>';
+}
+function toggle() {
+  return '<label class="filter"><input id="quiet-only" type="checkbox"> Quieter picks only</label>';
+}
+function recommendation(item) {
+  const popularRank = {scotland:1, england:1, switzerland:4, czechia:2, poland:2, italy:1};
+  const photo = destination.quietRank === item.rank ? destination.quietPhoto : item.rank === popularRank[destination.id] ? destination.hero : null;
+  return '<article class="recommendation" id="' + cardId(item) + '" tabindex="-1" data-item="' + item.rank + '" data-quiet="' + item.quiet + '">' +
+    '<div class="rec-body"><div class="rank">' + String(item.rank).padStart(2,'0') + '</div><div class="rec-text"><div class="badges">' + badge(item) + '</div><h3>' + esc(item.name) + '</h3><p>' + decorate(item.description) + '</p>' +
+    (item.pins.length > 1 ? '<p class="stops"><strong>Start:</strong> ' + esc(item.pins[0].name) + ' <span>·</span> ' + item.pins.slice(1).map(pin => esc(pin.name)).join(' · ') + '</p>' : item.pins[0].name !== item.name ? '<p class="stops"><strong>Map point:</strong> ' + esc(item.pins[0].name) + '</p>' : '') +
+    '<div class="rec-actions"><button type="button" data-show="' + destination.id + ':' + item.rank + '">' + icon('pin') + ' Show on map</button>' +
+    item.sources.map(source => '<a href="' + esc(source.url) + '" target="_blank" rel="noopener">' + esc(source.label) + '</a>').join('') + '</div></div></div>' + (photo ? '<figure>' + image(photo, false, true) + '<figcaption>' + credit(photo) + '</figcaption></figure>' : '') + '</article>';
+}
+function local() {
+  const next = destinations[destinations.indexOf(destination) + 1];
+  return hero(destination) + '<section class="wrap local-layout" id="recommendations"><div><p class="eyebrow">THE GUIDE</p><h2>Things to do in ' + destination.city + '</h2>' + toggle() + '<p id="result-count" aria-live="polite"></p>' +
+  (destination.plan ? '<aside class="plan"><h3>Three days based in Interlaken</h3><p>' + decorate(destination.plan) + '</p></aside>' : '') +
+  '<div class="recommendations">' + destination.items.map(recommendation).join('') + '</div></div><aside class="local-map" id="local-map"><p class="eyebrow">EXPLORE BY LOCATION</p><h2>' + destination.city + ' map</h2>' + mapPanel() + '</aside></section>' +
+  '<div class="wrap next-stop"><a href="/#destinations">All destinations</a>' + (next ? '<a href="' + href(next) + '">Next stop · ' + next.city + '</a>' : '<a href="/map/">Trip map</a>') + '</div>';
+}
+function fullMap() {
+  return '<section class="wrap trip-map-page"><p class="eyebrow">APRIL–MAY 2027</p><h1>Trip map</h1><p class="map-intro">Choose a destination on the map or in the filter to see its recommendations.</p><div class="map-controls"><label>Destination <select id="destination-filter"><option value="">All destinations</option>' +
+    destinations.map(stop => '<option value="' + stop.id + '">' + stop.city + ', ' + stop.country + '</option>').join('') +
+    '</select></label>' + toggle() + '</div><div class="trip-map-layout"><section class="trip-places" aria-label="Recommendations"><h2>Places on the trip</h2><p id="result-count" aria-live="polite"></p><div id="trip-list"></div></section><section class="trip-map-map" aria-label="Map">' + mapPanel() + '</section></div></section>';
+}
+app.innerHTML = destination ? local() : tripMap ? fullMap() : home();
+
+if (mapPage) {
+  const quiet = document.querySelector('#quiet-only');
+  const select = document.querySelector('#destination-filter');
+  const panel = document.querySelector('#map-panel');
+  const count = document.querySelector('#result-count');
+  const map = L.map(panel, {scrollWheelZoom:false, maxZoom:19, fadeAnimation:false, zoomControl:false}).setView(destination?.center || [49.6, 8.8], 5);
+  L.control.zoom({position:'bottomright'}).addTo(map);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const overlays = L.layerGroup().addTo(map);
+  const markers = new Map();
+  const zoomForPin = 16;
+  const labelIcon = (html, kind) => L.divIcon({html, className:'map-icon ' + kind, iconSize: kind === 'city-pin' ? [100,32] : [28,28]});
+  const listItem = (stop, item) => '<li><button type="button" data-show="' + stop.id + ':' + item.rank + '" aria-label="Show on map: ' + esc(item.name) + '">' + icon('pin') + '</button><div><a href="' + href(stop) + '#' + cardId(item) + '">' + item.rank + '. ' + esc(item.name) + '</a><div class="badges">' + badge(item) + '</div></div></li>';
+  function refresh() {
+    overlays.clearLayers();
+    markers.clear();
+    const selected = destination || destinations.find(stop => stop.id === select?.value);
+    const visible = (selected ? [selected] : destinations).map(stop => [stop,stop.items.filter(item => !quiet.checked || item.quiet)]);
+    const total = visible.reduce((sum, [,items]) => sum + items.length, 0);
+    count.textContent = total + (quiet.checked ? ' quieter picks' : ' recommendations');
+    if (tripMap) document.querySelector('#trip-list').innerHTML = visible.map(([stop, items]) => '<section><h3>' + stop.city + '</h3><ol>' + items.map(item => listItem(stop,item)).join('') + '</ol></section>').join('');
+    else document.querySelectorAll('[data-item]').forEach(card => {card.hidden = quiet.checked && card.dataset.quiet === 'false';});
+    if (!selected) {
+      L.polyline(destinations.map(stop => stop.center), {color:'#0b675e', weight:2, dashArray:'5 7', interactive:false}).addTo(overlays);
+      visible.forEach(([stop, items]) => {
+        const marker = L.marker(stop.center, {title:stop.city + ' · ' + items.length + ' places', alt:'Explore ' + stop.city, icon:labelIcon('<span class="city-label ' + stop.id + '">' + esc(stop.city) + '</span>','city-pin')})
+          .addTo(overlays).on('click', () => {select.value = stop.id; refresh(); select.focus({preventScroll:true});});
+        marker.getElement().setAttribute('aria-label', 'Explore ' + stop.city + ', ' + items.length + ' places');
+      });
+    } else {
+      visible.forEach(([stop, items]) => items.forEach(item => item.pins.forEach((pin,index) => {
+        const target = (tripMap ? href(stop) : '') + '#' + cardId(item);
+        const marker = L.marker([pin.lat,pin.lon], {title:pin.name + ' · ' + item.rank, alt:pin.name + ' · recommendation ' + item.rank, icon:labelIcon(item.rank, item.quiet ? 'place-pin quiet-pin' : 'place-pin')}).addTo(overlays);
+        marker.getElement().setAttribute('aria-label', pin.name + ', recommendation ' + item.rank);
+        marker.bindPopup('<div class="popup"><p class="popup-meta">' + stop.city + ' · No. ' + item.rank + ' · ' + (item.quiet ? '◇ Quieter pick' : 'Recommendation') + (item.dayTrip ? ' · Day trip' : '') + '</p><strong>' + esc(pin.name) + '</strong>' +
+          (pin.name !== item.name ? '<div>' + (item.pins.length > 1 ? (index === 0 ? 'Start · ' : 'Stop ' + (index + 1) + ' · ') : '') + esc(item.name) + '</div>' : '') +
+          '<p>' + decorate(item.description) + '</p><a href="' + target + '">Go to recommendation</a></div>');
+        if (index === 0) markers.set(stop.id + ':' + item.rank, marker);
+      })));
+    }
+    const coords = selected ? visible[0][1].flatMap(item => item.pins.map(pin => [pin.lat,pin.lon])) : destinations.map(stop => stop.center);
+    map.fitBounds(coords, {padding: selected ? [32,32] : [46,40], maxZoom:selected ? 14 : 6, animate:false});
+  }
+  function jumpToCard() {
+    const card = document.getElementById(location.hash.slice(1));
+    if (!destination || !card?.matches('[data-item]')) return;
+    if (card.hidden) { quiet.checked = false; refresh(); }
+    card.scrollIntoView({block:'start'});
+    card.focus({preventScroll:true});
+  }
+  app.addEventListener('click', event => {
+    const button = event.target.closest('[data-show]');
+    if (!button) return;
+    const key = button.dataset.show;
+    const id = key.split(':')[0];
+    if (select && select.value !== id) { select.value = id; refresh(); }
+    const marker = markers.get(key);
+    if (!marker) return;
+    panel.scrollIntoView({block:'center'});
+    panel.focus({preventScroll:true});
+    map.setView(marker.getLatLng(), zoomForPin, {animate:false});
+    marker.openPopup();
+    marker.getPopup().getElement()?.querySelector('.popup a')?.focus({preventScroll:true});
+  });
+  map.on('popupopen', event => {
+    const link = event.popup.getElement().querySelector('.popup a');
+    if (document.activeElement?.matches('.place-pin')) link.focus({preventScroll:true});
+    if (destination) link.addEventListener('click', click => {
+      click.preventDefault();
+      if (location.hash !== link.hash) history.pushState(null,'',link.hash);
+      map.closePopup();
+      jumpToCard();
+    });
+  });
+  select?.addEventListener('change', refresh);
+  quiet.addEventListener('change', refresh);
+  addEventListener('hashchange', jumpToCard);
+  refresh();
+  requestAnimationFrame(() => {
+    map.invalidateSize();
+    jumpToCard();
+    if (location.hash === '#local-map') document.querySelector('#local-map')?.scrollIntoView();
+  });
+}
+if (!mapPage && location.hash === '#destinations') document.querySelector('#destinations').scrollIntoView();
+
+
+
+
+
+
+

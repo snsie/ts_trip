@@ -1,0 +1,4 @@
+﻿__pycache__/
+scripts/wiki-cache.json
+scripts/nominatim-cache.json
+node_modules/

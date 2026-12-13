@@ -1,0 +1,477 @@
+{
+  "Edinburgh Castle": {
+    "lat": 55.94861111,
+    "lon": -3.20083333,
+    "source": "https://en.wikipedia.org/?curid=73309"
+  },
+  "Arthur’s Seat": {
+    "lat": 55.94416667,
+    "lon": -3.16194444,
+    "source": "https://en.wikipedia.org/?curid=617808"
+  },
+  "Royal Mile": {
+    "lat": 55.95055556,
+    "lon": -3.18555556,
+    "source": "https://en.wikipedia.org/?curid=156714"
+  },
+  "St Giles’ Cathedral": {
+    "lat": 55.94944444,
+    "lon": -3.19083333,
+    "source": "https://en.wikipedia.org/?curid=564524"
+  },
+  "National Museum of Scotland": {
+    "lat": 55.94694444,
+    "lon": -3.19,
+    "source": "https://en.wikipedia.org/?curid=11217508"
+  },
+  "Calton Hill": {
+    "lat": 55.95527778,
+    "lon": -3.18222222,
+    "source": "https://en.wikipedia.org/?curid=1500962"
+  },
+  "Dean Village": {
+    "lat": 55.952,
+    "lon": -3.218,
+    "source": "https://en.wikipedia.org/?curid=144696"
+  },
+  "Stockbridge": {
+    "lat": 55.95972222,
+    "lon": -3.20861111,
+    "source": "https://en.wikipedia.org/?curid=2936926"
+  },
+  "Royal Botanic Garden Edinburgh": {
+    "lat": 55.965,
+    "lon": -3.21,
+    "source": "https://en.wikipedia.org/?curid=1105269"
+  },
+  "Craigmillar Castle": {
+    "lat": 55.9259,
+    "lon": -3.1406,
+    "source": "https://en.wikipedia.org/?curid=1729979"
+  },
+  "Duddingston": {
+    "lat": 55.94163611,
+    "lon": -3.14673056,
+    "source": "https://en.wikipedia.org/?curid=2337883"
+  },
+  "Tower of London": {
+    "lat": 51.50805556,
+    "lon": -0.07611111,
+    "source": "https://en.wikipedia.org/?curid=31165"
+  },
+  "Tower Bridge": {
+    "lat": 51.5056,
+    "lon": -0.0753,
+    "source": "https://en.wikipedia.org/?curid=60646"
+  },
+  "Westminster Abbey": {
+    "lat": 51.49944444,
+    "lon": -0.1275,
+    "source": "https://en.wikipedia.org/?curid=43245"
+  },
+  "Big Ben": {
+    "lat": 51.5007,
+    "lon": -0.1245,
+    "source": "https://en.wikipedia.org/?curid=7290308"
+  },
+  "Westminster Bridge": {
+    "lat": 51.50083333,
+    "lon": -0.12194444,
+    "source": "https://en.wikipedia.org/?curid=360373"
+  },
+  "British Museum": {
+    "lat": 51.5194,
+    "lon": -0.1269,
+    "source": "https://en.wikipedia.org/?curid=4675"
+  },
+  "Tate Modern": {
+    "lat": 51.5078,
+    "lon": -0.0994,
+    "source": "https://en.wikipedia.org/?curid=31119"
+  },
+  "National Gallery": {
+    "lat": 51.5089,
+    "lon": -0.1283,
+    "source": "https://en.wikipedia.org/?curid=98616"
+  },
+  "Covent Garden": {
+    "lat": 51.5125,
+    "lon": -0.1225,
+    "source": "https://en.wikipedia.org/?curid=161781"
+  },
+  "Westminster Pier": {
+    "lat": 51.5017374,
+    "lon": -0.1231427,
+    "source": "https://www.openstreetmap.org/node/1233822757"
+  },
+  "Greenwich Pier": {
+    "lat": 51.4840612,
+    "lon": -0.0094126,
+    "source": "https://www.openstreetmap.org/node/560020876"
+  },
+  "Greenwich Park": {
+    "lat": 51.4773,
+    "lon": 0,
+    "source": "https://en.wikipedia.org/?curid=333732"
+  },
+  "London Palladium": {
+    "lat": 51.5146,
+    "lon": -0.1405,
+    "source": "https://en.wikipedia.org/?curid=243023"
+  },
+  "Sir John Soane’s Museum": {
+    "lat": 51.516998,
+    "lon": -0.117402,
+    "source": "https://en.wikipedia.org/?curid=325015"
+  },
+  "Leighton House": {
+    "lat": 51.49858056,
+    "lon": -0.20308889,
+    "source": "https://en.wikipedia.org/?curid=2563445"
+  },
+  "Highgate Cemetery": {
+    "lat": 51.567,
+    "lon": -0.147,
+    "source": "https://en.wikipedia.org/?curid=70188"
+  },
+  "Lauterbrunnen railway station": {
+    "lat": 46.598434,
+    "lon": 7.90808869,
+    "source": "https://en.wikipedia.org/?curid=12778470"
+  },
+  "Staubbach Falls": {
+    "lat": 46.58965,
+    "lon": 7.905505,
+    "source": "https://en.wikipedia.org/?curid=946042"
+  },
+  "Mürren": {
+    "lat": 46.55944444,
+    "lon": 7.89222222,
+    "source": "https://en.wikipedia.org/?curid=665853"
+  },
+  "Interlaken Ost boat landing": {
+    "lat": 46.6917077,
+    "lon": 7.8691541,
+    "source": "https://www.openstreetmap.org/node/951254643"
+  },
+  "Brienz boat landing": {
+    "lat": 46.75422,
+    "lon": 8.0382719,
+    "source": "https://www.openstreetmap.org/node/28332828"
+  },
+  "Harderbahn valley station": {
+    "lat": 46.6909758,
+    "lon": 7.865418,
+    "source": "https://www.openstreetmap.org/node/8962023813"
+  },
+  "Harder Kulm": {
+    "lat": 46.697173,
+    "lon": 7.851614,
+    "source": "https://www.outdooractive.com/en/poi/berner-oberland/zwei-seen-steg-harder-kulm/63231904/"
+  },
+  "Jungfraujoch": {
+    "lat": 46.54722222,
+    "lon": 7.98055556,
+    "source": "https://en.wikipedia.org/?curid=654488"
+  },
+  "Spiez harbor": {
+    "lat": 46.6886254,
+    "lon": 7.6898616,
+    "source": "https://www.openstreetmap.org/node/419069098"
+  },
+  "Unterseen market square": {
+    "lat": 46.686919,
+    "lon": 7.8493953,
+    "source": "https://www.openstreetmap.org/relation/9962600"
+  },
+  "Prague Castle": {
+    "lat": 50.09,
+    "lon": 14.4,
+    "source": "https://en.wikipedia.org/?curid=672020"
+  },
+  "St. Vitus Cathedral": {
+    "lat": 50.09083333,
+    "lon": 14.40055556,
+    "source": "https://en.wikipedia.org/?curid=429421"
+  },
+  "Golden Lane": {
+    "lat": 50.0922,
+    "lon": 14.4039,
+    "source": "https://en.wikipedia.org/?curid=10991272"
+  },
+  "Charles Bridge": {
+    "lat": 50.08638889,
+    "lon": 14.41194444,
+    "source": "https://en.wikipedia.org/?curid=515933"
+  },
+  "Old Town Square": {
+    "lat": 50.0875,
+    "lon": 14.4214,
+    "source": "https://en.wikipedia.org/?curid=4043755"
+  },
+  "Prague Astronomical Clock": {
+    "lat": 50.08700833,
+    "lon": 14.42091667,
+    "source": "https://en.wikipedia.org/?curid=684873"
+  },
+  "Old Jewish Cemetery": {
+    "lat": 50.08972222,
+    "lon": 14.41722222,
+    "source": "https://en.wikipedia.org/?curid=5378438"
+  },
+  "Spanish Synagogue": {
+    "lat": 50.090278,
+    "lon": 14.420833,
+    "source": "https://en.wikipedia.org/?curid=17945844"
+  },
+  "Malostranské Square": {
+    "lat": 50.0881,
+    "lon": 14.4039,
+    "source": "https://en.wikipedia.org/?curid=42063622"
+  },
+  "Kampa Island": {
+    "lat": 50.085,
+    "lon": 14.40833333,
+    "source": "https://en.wikipedia.org/?curid=10160410"
+  },
+  "Petřín Hill": {
+    "lat": 50.08361111,
+    "lon": 14.39527778,
+    "source": "https://en.wikipedia.org/?curid=8472768"
+  },
+  "Vyšehrad": {
+    "lat": 50.06416667,
+    "lon": 14.41944444,
+    "source": "https://en.wikipedia.org/?curid=831652"
+  },
+  "Basilica of St. Peter and St. Paul": {
+    "lat": 50.06436,
+    "lon": 14.41779,
+    "source": "https://en.wikipedia.org/?curid=1178117"
+  },
+  "Vrtba Garden": {
+    "lat": 50.08642222,
+    "lon": 14.40233333,
+    "source": "https://en.wikipedia.org/?curid=55487930"
+  },
+  "Karlov": {
+    "lat": 50.06861111,
+    "lon": 14.42833333,
+    "source": "https://en.wikipedia.org/?curid=57526466"
+  },
+  "Wawel Castle": {
+    "lat": 50.05388889,
+    "lon": 19.93472222,
+    "source": "https://en.wikipedia.org/?curid=1988124"
+  },
+  "Wawel Cathedral": {
+    "lat": 50.0546,
+    "lon": 19.9354,
+    "source": "https://en.wikipedia.org/?curid=1132032"
+  },
+  "Main Market Square": {
+    "lat": 50.06216,
+    "lon": 19.93818,
+    "source": "https://www.openstreetmap.org/?mlat=50.06216&mlon=19.93818#map=19/50.06216/19.93818"
+  },
+  "St. Mary’s Basilica": {
+    "lat": 50.06166667,
+    "lon": 19.93916667,
+    "source": "https://en.wikipedia.org/?curid=528149"
+  },
+  "Szeroka Street": {
+    "lat": 50.05141,
+    "lon": 19.94857,
+    "source": "https://en.wikipedia.org/?curid=8842909"
+  },
+  "Schindler’s Factory Museum": {
+    "lat": 50.0474,
+    "lon": 19.96175,
+    "source": "https://en.wikipedia.org/?curid=42102804"
+  },
+  "Birkenau": {
+    "lat": 50.0346203,
+    "lon": 19.1807846,
+    "source": "https://www.openstreetmap.org/node/8810080006"
+  },
+  "Wieliczka Salt Mine": {
+    "lat": 49.97916667,
+    "lon": 20.06388889,
+    "source": "https://en.wikipedia.org/?curid=5522313"
+  },
+  "Rynek Underground Museum": {
+    "lat": 50.06202,
+    "lon": 19.93776,
+    "source": "https://en.wikipedia.org/?curid=28203326"
+  },
+  "Colosseum": {
+    "lat": 41.8903,
+    "lon": 12.4922,
+    "source": "https://en.wikipedia.org/?curid=49603"
+  },
+  "Roman Forum": {
+    "lat": 41.8922,
+    "lon": 12.4852,
+    "source": "https://en.wikipedia.org/?curid=92894"
+  },
+  "Palatine Hill": {
+    "lat": 41.88833333,
+    "lon": 12.48694444,
+    "source": "https://en.wikipedia.org/?curid=159890"
+  },
+  "Vatican Museums": {
+    "lat": 41.9064,
+    "lon": 12.4544,
+    "source": "https://en.wikipedia.org/?curid=229765"
+  },
+  "Sistine Chapel": {
+    "lat": 41.90305556,
+    "lon": 12.45444444,
+    "source": "https://en.wikipedia.org/?curid=77698"
+  },
+  "St. Peter’s Basilica": {
+    "lat": 41.90222222,
+    "lon": 12.45333333,
+    "source": "https://en.wikipedia.org/?curid=73188"
+  },
+  "Piazza Navona": {
+    "lat": 41.899,
+    "lon": 12.4731,
+    "source": "https://en.wikipedia.org/?curid=634993"
+  },
+  "Pantheon": {
+    "lat": 41.8986,
+    "lon": 12.4768,
+    "source": "https://en.wikipedia.org/?curid=340002"
+  },
+  "Trevi Fountain": {
+    "lat": 41.90083333,
+    "lon": 12.48305556,
+    "source": "https://en.wikipedia.org/?curid=335740"
+  },
+  "Borghese Gallery": {
+    "lat": 41.9142,
+    "lon": 12.4922,
+    "source": "https://en.wikipedia.org/?curid=736555"
+  },
+  "Janiculum": {
+    "lat": 41.89166667,
+    "lon": 12.46111111,
+    "source": "https://en.wikipedia.org/?curid=743552"
+  },
+  "Santa Maria in Trastevere": {
+    "lat": 41.88944444,
+    "lon": 12.46972222,
+    "source": "https://en.wikipedia.org/?curid=1744796"
+  },
+  "Capitoline Museums": {
+    "lat": 41.8931,
+    "lon": 12.4828,
+    "source": "https://en.wikipedia.org/?curid=2388402"
+  },
+  "Park of the Aqueducts": {
+    "lat": 41.847,
+    "lon": 12.562,
+    "source": "https://en.wikipedia.org/?curid=13805255"
+  },
+  "Centrale Montemartini": {
+    "lat": 41.867049,
+    "lon": 12.478972,
+    "source": "https://www.centralemontemartini.org/it/informazioni_pratiche/orari_e_indirizzi/centrale_montemartini"
+  },
+  "Basilica of San Clemente": {
+    "lat": 41.88944444,
+    "lon": 12.4975,
+    "source": "https://en.wikipedia.org/?curid=634901"
+  },
+  "Dr Neil’s Garden": {
+    "lat": 55.9409031,
+    "lon": -3.1491976,
+    "source": "https://www.openstreetmap.org/way/29400564"
+  },
+  "Colinton Tunnel": {
+    "lat": 55.9084901,
+    "lon": -3.2587473,
+    "source": "https://www.openstreetmap.org/node/27467007"
+  },
+  "Craiglockhart Dell": {
+    "lat": 55.9191674,
+    "lon": -3.2480524,
+    "source": "https://www.openstreetmap.org/node/529086786"
+  },
+  "Höhematte landing area": {
+    "lat": 46.6860146,
+    "lon": 7.8573349,
+    "source": "https://www.openstreetmap.org/relation/1173420"
+  },
+  "Giessbach Falls": {
+    "lat": 46.7335518,
+    "lon": 8.0238235,
+    "source": "https://www.openstreetmap.org/node/390929888"
+  },
+  "St. Beatus Caves": {
+    "lat": 46.684671,
+    "lon": 7.782307,
+    "source": "https://www.openstreetmap.org/node/745919883"
+  },
+  "Nový Svět": {
+    "lat": 50.0909168,
+    "lon": 14.3914434,
+    "source": "https://www.openstreetmap.org/way/27167049"
+  },
+  "Palackého náměstí": {
+    "lat": 50.0729562,
+    "lon": 14.4147484,
+    "source": "https://www.openstreetmap.org/relation/4262227"
+  },
+  "Cloth Hall": {
+    "lat": 50.0617012,
+    "lon": 19.9373511,
+    "source": "https://www.openstreetmap.org/way/23256528"
+  },
+  "Ghetto Heroes Square": {
+    "lat": 50.0465237,
+    "lon": 19.9542679,
+    "source": "https://www.openstreetmap.org/relation/14579005"
+  },
+  "Krakus Mound": {
+    "lat": 50.0380822,
+    "lon": 19.958435,
+    "source": "https://www.openstreetmap.org/node/288621733"
+  },
+  "Plac Centralny": {
+    "lat": 50.0718815,
+    "lon": 20.0380667,
+    "source": "https://www.openstreetmap.org/way/157627315"
+  },
+  "Tyniec Abbey": {
+    "lat": 50.018953,
+    "lon": 19.802114,
+    "source": "https://www.coe.int/en/web/cultural-routes/-/benedictine-abbey-of-tyniec"
+  },
+  "Fountain of the Frogs": {
+    "lat": 41.9187196,
+    "lon": 12.5023882,
+    "source": "https://www.openstreetmap.org/node/1387910036"
+  },
+  "Holyrood Park Education Centre": {
+    "lat": 55.9536825,
+    "lon": -3.1677384,
+    "source": "https://www.openstreetmap.org/way/131968086"
+  },
+  "Auschwitz I Visitor Services Center": {
+    "lat": 50.029787,
+    "lon": 19.204869,
+    "source": "https://www.auschwitz.org/en/visiting/getting-to-the-museum/"
+  },
+  "Pincio Terrace, Villa Borghese": {
+    "lat": 41.91095,
+    "lon": 12.47808,
+    "source": "https://www.turismoroma.it/en/places/pincio"
+  },
+  "South Bank at Westminster Bridge": {
+    "lat": 51.50105,
+    "lon": -0.12023,
+    "source": "https://www.openstreetmap.org/?mlat=51.50105&mlon=-0.12023#map=19/51.50105/-0.12023"
+  }
+}

@@ -1,0 +1,1780 @@
+[
+  {
+    "id": "scotland",
+    "city": "Edinburgh",
+    "country": "Scotland",
+    "intro": "Climb from the Old Town to volcanic viewpoints, then follow the Water of Leith into quieter corners of the city.",
+    "center": [
+      55.9533,
+      -3.1883
+    ],
+    "hero": {
+      "src": "/assets/scotland.webp",
+      "small": "/assets/scotland-small.webp",
+      "alt": "Edinburgh Castle above the greenery of Princes Street Gardens",
+      "author": "Kim Traynor",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_Princes_Street_Gardens.jpg",
+      "title": "Edinburgh Castle from Princes Street Gardens.jpg"
+    },
+    "quietPhoto": {
+      "src": "/assets/scotland-quiet.webp",
+      "small": null,
+      "alt": "The stone walls of Craigmillar Castle",
+      "author": "Photograph by Stuart Yeates, from en:Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Craigmillar_Castle.jpg",
+      "title": "Craigmillar Castle.jpg"
+    },
+    "quietRank": 8,
+    "plan": null,
+    "items": [
+      {
+        "rank": 1,
+        "name": "Edinburgh Castle",
+        "description": "Start with the hilltop fortress for Scottish history and views over the city.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://edinburgh.org/things-to-do/top-attractions/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Edinburgh Castle",
+            "lat": 55.94861111,
+            "lon": -3.20083333,
+            "source": "https://en.wikipedia.org/?curid=73309"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Hike Arthur’s Seat",
+        "description": "The best panoramic walk in the city on a clear, dry day.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.edinburghtourism.org/duddingston-village/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Holyrood Park Education Centre",
+            "lat": 55.9536825,
+            "lon": -3.1677384,
+            "source": "https://www.openstreetmap.org/way/131968086"
+          },
+          {
+            "name": "Arthur’s Seat",
+            "lat": 55.94416667,
+            "lon": -3.16194444,
+            "source": "https://en.wikipedia.org/?curid=617808"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Explore the Royal Mile and its closes",
+        "description": "Duck down the narrow passages off the main street, and stop at St Giles’ Cathedral.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://edinburgh.org/neighbourhoods/the-royal-mile/attractions/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Royal Mile",
+            "lat": 55.95055556,
+            "lon": -3.18555556,
+            "source": "https://en.wikipedia.org/?curid=156714"
+          },
+          {
+            "name": "St Giles’ Cathedral",
+            "lat": 55.94944444,
+            "lon": -3.19083333,
+            "source": "https://en.wikipedia.org/?curid=564524"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "National Museum of Scotland",
+        "description": "A good rainy-day stop for Scottish history, science, and the grand Victorian hall.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://edinburgh.org/things-to-do/top-attractions/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "National Museum of Scotland",
+            "lat": 55.94694444,
+            "lon": -3.19,
+            "source": "https://en.wikipedia.org/?curid=11217508"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Calton Hill",
+        "description": "An easier climb than Arthur’s Seat, with one of the best views back toward the Old Town.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://edinburgh.org/inspire/edinburgh-city-guides/heritage/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Calton Hill",
+            "lat": 55.95527778,
+            "lon": -3.18222222,
+            "source": "https://en.wikipedia.org/?curid=1500962"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Walk the Water of Leith from Dean Village to Stockbridge",
+        "description": "Take the riverside path and end with coffee or lunch in Stockbridge.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://edinburgh.org/blog/discover-the-water-of-leith-walkway/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://hiddenscotland.com/listings/water-of-leith"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Dean Village",
+            "lat": 55.952,
+            "lon": -3.218,
+            "source": "https://en.wikipedia.org/?curid=144696"
+          },
+          {
+            "name": "Stockbridge",
+            "lat": 55.95972222,
+            "lon": -3.20861111,
+            "source": "https://en.wikipedia.org/?curid=2936926"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Royal Botanic Garden",
+        "description": "Make time for the woodland garden and rhododendrons on a spring afternoon.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.rbge.org.uk/edinburgh/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Royal Botanic Garden Edinburgh",
+            "lat": 55.965,
+            "lon": -3.21,
+            "source": "https://en.wikipedia.org/?curid=1105269"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Craigmillar Castle",
+        "description": "Explore the rooms and courtyards of a ruined castle on the south side of the city.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.historicenvironment.scot/visit/all/craigmillar-castle/plan-your-visit/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Craigmillar Castle",
+            "lat": 55.9259,
+            "lon": -3.1406,
+            "source": "https://en.wikipedia.org/?curid=1729979"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Duddingston and Dr Neil’s Garden",
+        "description": "A stone village and a hillside garden tucked behind Arthur’s Seat. Pair them with Holyrood Park.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.edinburghtourism.org/edinburgh-neighbourhoods/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.edinburghtourism.org/duddingston-village/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Duddingston",
+            "lat": 55.94163611,
+            "lon": -3.14673056,
+            "source": "https://en.wikipedia.org/?curid=2337883"
+          },
+          {
+            "name": "Dr Neil’s Garden",
+            "lat": 55.9409031,
+            "lon": -3.1491976,
+            "source": "https://www.openstreetmap.org/way/29400564"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Colinton Tunnel and Craiglockhart Dell",
+        "description": "Walk through a former railway tunnel filled with murals, then follow the river into the wooded dell.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.waterofleith.org.uk/art-and-attractions/colinton-tunnel-mural/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Colinton Tunnel",
+            "lat": 55.9084901,
+            "lon": -3.2587473,
+            "source": "https://www.openstreetmap.org/node/27467007"
+          },
+          {
+            "name": "Craiglockhart Dell",
+            "lat": 55.9191674,
+            "lon": -3.2480524,
+            "source": "https://www.openstreetmap.org/node/529086786"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "england",
+    "city": "London",
+    "country": "England",
+    "intro": "Use the Thames to link historic landmarks, galleries and Greenwich, with time for a West End evening.",
+    "center": [
+      51.5074,
+      -0.1278
+    ],
+    "hero": {
+      "src": "/assets/england.webp",
+      "small": "/assets/england-small.webp",
+      "alt": "Tower Bridge crossing the River Thames",
+      "author": "Fuzzypiggy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+      "title": "Tower Bridge at Dawn.jpg"
+    },
+    "quietPhoto": {
+      "src": "/assets/england-quiet.webp",
+      "small": null,
+      "alt": "The exterior of Leighton House",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Casa_de_Leighton,_Londres,_Inglaterra,_2022-11-26,_DD_40.jpg",
+      "title": "Casa de Leighton, Londres, Inglaterra, 2022-11-26, DD 40.jpg"
+    },
+    "quietRank": 9,
+    "plan": null,
+    "items": [
+      {
+        "rank": 1,
+        "name": "Tower of London and Tower Bridge",
+        "description": "See the Crown Jewels, explore the fortress, then cross the bridge on foot.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/famous-landmarks-london"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Tower of London",
+            "lat": 51.50805556,
+            "lon": -0.07611111,
+            "source": "https://en.wikipedia.org/?curid=31165"
+          },
+          {
+            "name": "Tower Bridge",
+            "lat": 51.5056,
+            "lon": -0.0753,
+            "source": "https://en.wikipedia.org/?curid=60646"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Westminster Abbey and Big Ben",
+        "description": "Tour the abbey, then cross Westminster Bridge for the view back across the Thames.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/best-things-to-do-in-london"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/famous-landmarks-london"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Westminster Abbey",
+            "lat": 51.49944444,
+            "lon": -0.1275,
+            "source": "https://en.wikipedia.org/?curid=43245"
+          },
+          {
+            "name": "Big Ben",
+            "lat": 51.5007,
+            "lon": -0.1245,
+            "source": "https://en.wikipedia.org/?curid=7290308"
+          },
+          {
+            "name": "Westminster Bridge",
+            "lat": 51.50083333,
+            "lon": -0.12194444,
+            "source": "https://en.wikipedia.org/?curid=360373"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "British Museum",
+        "description": "Pick a few galleries that interest you. The Egyptian and Assyrian collections alone can fill a visit.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction"
+          }
+        ],
+        "pins": [
+          {
+            "name": "British Museum",
+            "lat": 51.5194,
+            "lon": -0.1269,
+            "source": "https://en.wikipedia.org/?curid=4675"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Walk the South Bank",
+        "description": "Follow the Thames from Westminster toward the Tate Modern, with plenty of places to stop along the way.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/london-areas/south-bank/things-to-do-south-bank"
+          }
+        ],
+        "pins": [
+          {
+            "name": "South Bank at Westminster Bridge",
+            "lat": 51.50105,
+            "lon": -0.12023,
+            "source": "https://www.openstreetmap.org/?mlat=51.50105&mlon=-0.12023#map=19/51.50105/-0.12023"
+          },
+          {
+            "name": "Tate Modern",
+            "lat": 51.5078,
+            "lon": -0.0994,
+            "source": "https://en.wikipedia.org/?curid=31119"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "National Gallery and Covent Garden",
+        "description": "See a few paintings at Trafalgar Square, then walk to Covent Garden for dinner or a show.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/london-attractions-map"
+          }
+        ],
+        "pins": [
+          {
+            "name": "National Gallery",
+            "lat": 51.5089,
+            "lon": -0.1283,
+            "source": "https://en.wikipedia.org/?curid=98616"
+          },
+          {
+            "name": "Covent Garden",
+            "lat": 51.5125,
+            "lon": -0.1225,
+            "source": "https://en.wikipedia.org/?curid=161781"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Take the river bus to Greenwich",
+        "description": "The boat ride is part of the experience. Walk up through Greenwich Park for the skyline view.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/london-areas/greenwich/how-to-get-to-greenwich"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.rmg.co.uk/plan-your-visit/visit-greenwich/river-cruises"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Westminster Pier",
+            "lat": 51.5017374,
+            "lon": -0.1231427,
+            "source": "https://www.openstreetmap.org/node/1233822757"
+          },
+          {
+            "name": "Greenwich Pier",
+            "lat": 51.4840612,
+            "lon": -0.0094126,
+            "source": "https://www.openstreetmap.org/node/560020876"
+          },
+          {
+            "name": "Greenwich Park",
+            "lat": 51.4773,
+            "lon": 0,
+            "source": "https://en.wikipedia.org/?curid=333732"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "See a West End show",
+        "description": "Build one evening around a play or musical.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/london-attractions-map"
+          }
+        ],
+        "pins": [
+          {
+            "name": "London Palladium",
+            "lat": 51.5146,
+            "lon": -0.1405,
+            "source": "https://en.wikipedia.org/?curid=243023"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Sir John Soane’s Museum",
+        "description": "An architect’s house packed with antiquities, paintings, and ingenious little rooms. Look for the hinged panels in the Picture Room.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/quirky-london"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Sir John Soane’s Museum",
+            "lat": 51.516998,
+            "lon": -0.117402,
+            "source": "https://en.wikipedia.org/?curid=325015"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Leighton House",
+        "description": "A Victorian artist’s home with a domed Arab Hall lined with intricate tiles.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/peaceful-places-you-wont-believe-are-in-london"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Leighton House",
+            "lat": 51.49858056,
+            "lon": -0.20308889,
+            "source": "https://en.wikipedia.org/?curid=2563445"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Highgate Cemetery",
+        "description": "Wooded paths and elaborate tombs make this one of London’s most atmospheric walks.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/peaceful-places-you-wont-believe-are-in-london"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Highgate Cemetery",
+            "lat": 51.567,
+            "lon": -0.147,
+            "source": "https://en.wikipedia.org/?curid=70188"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "switzerland",
+    "city": "Interlaken",
+    "country": "Switzerland",
+    "intro": "Base yourself between Lakes Thun and Brienz for lakeside walks, mountain villages and a high-alpine outing.",
+    "center": [
+      46.6863,
+      7.8632
+    ],
+    "hero": {
+      "src": "/assets/switzerland.webp",
+      "small": "/assets/switzerland-small.webp",
+      "alt": "Interlaken and the two lakes viewed from Harder Kulm",
+      "author": "Pierre-Selim Huard",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:View_of_Interlaken_from_Harder_Kulm_2023-07-20_10-29-55.jpg",
+      "title": "View of Interlaken from Harder Kulm 2023-07-20 10-29-55.jpg"
+    },
+    "quietPhoto": {
+      "src": "/assets/switzerland-quiet.webp",
+      "small": null,
+      "alt": "White water cascading over wooded rock at Giessbach Falls",
+      "author": "marsupium photography",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Giessbach_Falls_(9396247522).jpg",
+      "title": "Giessbach Falls (9396247522).jpg"
+    },
+    "quietRank": 7,
+    "plan": "For your **three days based in Interlaken**, I’d do **Lauterbrunnen and Mürren**, **Lake Brienz and Giessbach Falls**, and **Jungfraujoch on the clearest day**. Spiez and the caves make a good third day if the peaks stay clouded in.",
+    "items": [
+      {
+        "rank": 1,
+        "name": "Lauterbrunnen Valley",
+        "description": "Walk from the village toward Staubbach Falls for the classic view of waterfalls dropping off the valley walls.",
+        "quiet": false,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://lauterbrunnen.swiss/en/discover/places-to-visit.html"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.myswitzerland.com/en-ch/destinations/jungfrau-region/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Lauterbrunnen railway station",
+            "lat": 46.598434,
+            "lon": 7.90808869,
+            "source": "https://en.wikipedia.org/?curid=12778470"
+          },
+          {
+            "name": "Staubbach Falls",
+            "lat": 46.58965,
+            "lon": 7.905505,
+            "source": "https://en.wikipedia.org/?curid=946042"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Mürren",
+        "description": "Spend part of a day in a car-free mountain village with views across the valley.",
+        "quiet": false,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://lauterbrunnen.swiss/en/discover/places-to-visit.html"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Mürren",
+            "lat": 46.55944444,
+            "lon": 7.89222222,
+            "source": "https://en.wikipedia.org/?curid=665853"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Cruise Lake Brienz",
+        "description": "Take in the turquoise water and steep shoreline from the boat. Check the spring timetable before planning a stop.",
+        "quiet": false,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.bls.ch/en/freizeit-und-ferien/ausfluege/schifffahrt-thunersee-brienzersee"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://cariboo-bls-schiff.fra1.cdn.digitaloceanspaces.com/528/01M6JP8P52VEYNFMADZM8TFHHZ.pdf#page=16"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Interlaken Ost boat landing",
+            "lat": 46.6917077,
+            "lon": 7.8691541,
+            "source": "https://www.openstreetmap.org/node/951254643"
+          },
+          {
+            "name": "Brienz boat landing",
+            "lat": 46.75422,
+            "lon": 8.0382719,
+            "source": "https://www.openstreetmap.org/node/28332828"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Harder Kulm",
+        "description": "Take the funicular for a view of both lakes and the Jungfrau peaks. The operator lists **March 26, 2027** as the spring reopening.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.jungfrau.ch/en-gb/harder-kulm/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Harderbahn valley station",
+            "lat": 46.6909758,
+            "lon": 7.865418,
+            "source": "https://www.openstreetmap.org/node/8962023813"
+          },
+          {
+            "name": "Harder Kulm",
+            "lat": 46.697173,
+            "lon": 7.851614,
+            "source": "https://www.outdooractive.com/en/poi/berner-oberland/zwei-seen-steg-harder-kulm/63231904/"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Jungfraujoch",
+        "description": "The big high-alpine excursion, with glacier views on a clear day. I’d give it your best weather window if it’s high on your list.",
+        "quiet": false,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://dam.media.jungfrau.ch/image/upload/v1796629497/Jungfraubahnen_Fahrpreise_Preisliste_2027.pdf#page=1"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://lauterbrunnen.swiss/en/discover/places-to-visit.html"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Jungfraujoch",
+            "lat": 46.54722222,
+            "lon": 7.98055556,
+            "source": "https://en.wikipedia.org/?curid=654488"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Tandem paragliding",
+        "description": "See the lakes and mountains from above if you want an active outing.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.jungfrau.ch/en-gb/interlaken/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.jungfrau.ch/en-gb/lauterbrunnen/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Höhematte landing area",
+            "lat": 46.6860146,
+            "lon": 7.8573349,
+            "source": "https://www.openstreetmap.org/relation/1173420"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Giessbach Falls",
+        "description": "Follow the wooded paths beside a series of cascades above Lake Brienz. This would be my first stop on the lake.",
+        "quiet": true,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.interlaken.swiss/en/experiences/poi/giessbach-falls"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Giessbach Falls",
+            "lat": 46.7335518,
+            "lon": 8.0238235,
+            "source": "https://www.openstreetmap.org/node/390929888"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Spiez",
+        "description": "Walk around the harbor, then head up toward the vineyards for views over Lake Thun.",
+        "quiet": true,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.bls.ch/en/freizeit-und-ferien/ausfluege/schifffahrt-thunersee-brienzersee"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://lakebrienz.com/lake-thun-or-brienz/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Spiez harbor",
+            "lat": 46.6886254,
+            "lon": 7.6898616,
+            "source": "https://www.openstreetmap.org/node/419069098"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "St. Beatus Caves",
+        "description": "Explore the underground passages and waterfalls above Lake Thun. A good option when clouds obscure the peaks.",
+        "quiet": true,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.bls-schiff.ch/sites/default/files/2025-03/excursion-tips_2025.pdf#page=2"
+          }
+        ],
+        "pins": [
+          {
+            "name": "St. Beatus Caves",
+            "lat": 46.684671,
+            "lon": 7.782307,
+            "source": "https://www.openstreetmap.org/node/745919883"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Unterseen Old Town",
+        "description": "Walk over from central Interlaken for the historic market square. It’s an easy addition on arrival day.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.jungfrau.ch/en-gb/interlaken/old-town-and-castle/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Unterseen market square",
+            "lat": 46.686919,
+            "lon": 7.8493953,
+            "source": "https://www.openstreetmap.org/relation/9962600"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "czechia",
+    "city": "Prague",
+    "country": "Czechia",
+    "intro": "Cross the Vltava between the Old Town and the castle district, then seek out gardens and hilltop walks.",
+    "center": [
+      50.0875,
+      14.4213
+    ],
+    "hero": {
+      "src": "/assets/czechia.webp",
+      "small": "/assets/czechia-small.webp",
+      "alt": "The stone arches of Charles Bridge below Prague Castle and St. Vitus Cathedral",
+      "author": "Mattsjc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Prague_Castle_and_Charles_Bridge_over_Vltava.jpg",
+      "title": "Prague Castle and Charles Bridge over Vltava.jpg"
+    },
+    "quietPhoto": {
+      "src": "/assets/czechia-quiet.webp",
+      "small": null,
+      "alt": "Sculpture and formal planting on a terrace of Vrtba Garden, Prague",
+      "author": "Juan de Vojníkov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Vrtbovsk%C3%A1_zahrada,_dekorace_druh%C3%A9ho_parteru.JPG",
+      "title": "Vrtbovská zahrada, dekorace druhého parteru.JPG"
+    },
+    "quietRank": 9,
+    "plan": null,
+    "items": [
+      {
+        "rank": 1,
+        "name": "Prague Castle and St. Vitus Cathedral",
+        "description": "Explore the castle courtyards, cathedral, and Golden Lane.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/objevujte/prague-castle-prazsky-hrad/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Prague Castle",
+            "lat": 50.09,
+            "lon": 14.4,
+            "source": "https://en.wikipedia.org/?curid=672020"
+          },
+          {
+            "name": "St. Vitus Cathedral",
+            "lat": 50.09083333,
+            "lon": 14.40055556,
+            "source": "https://en.wikipedia.org/?curid=429421"
+          },
+          {
+            "name": "Golden Lane",
+            "lat": 50.0922,
+            "lon": 14.4039,
+            "source": "https://en.wikipedia.org/?curid=10991272"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Cross Charles Bridge early",
+        "description": "Go before breakfast for a calmer walk and views toward the castle.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/home/discover/one-day-in-prague-you-wont-want-to-leave"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Charles Bridge",
+            "lat": 50.08638889,
+            "lon": 14.41194444,
+            "source": "https://en.wikipedia.org/?curid=515933"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Old Town Square and the Astronomical Clock",
+        "description": "Climb the Old Town Hall tower for a view over the square and surrounding rooftops.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/objevujte-kategorie/sites/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://prague.eu/en/objevujte-kategorie/monuments-architecture/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Old Town Square",
+            "lat": 50.0875,
+            "lon": 14.4214,
+            "source": "https://en.wikipedia.org/?curid=4043755"
+          },
+          {
+            "name": "Prague Astronomical Clock",
+            "lat": 50.08700833,
+            "lon": 14.42091667,
+            "source": "https://en.wikipedia.org/?curid=684873"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Josefov, the Jewish Quarter",
+        "description": "Give the synagogues and Old Jewish Cemetery a few hours.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/produkt/old-town-jewish-quarter-4/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Old Jewish Cemetery",
+            "lat": 50.08972222,
+            "lon": 14.41722222,
+            "source": "https://en.wikipedia.org/?curid=5378438"
+          },
+          {
+            "name": "Spanish Synagogue",
+            "lat": 50.090278,
+            "lon": 14.420833,
+            "source": "https://en.wikipedia.org/?curid=17945844"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Malá Strana and Kampa Island",
+        "description": "Wander the lanes below the castle, then follow the river around Kampa.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/home/discover/one-day-in-prague-you-wont-want-to-leave"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Malostranské Square",
+            "lat": 50.0881,
+            "lon": 14.4039,
+            "source": "https://en.wikipedia.org/?curid=42063622"
+          },
+          {
+            "name": "Kampa Island",
+            "lat": 50.085,
+            "lon": 14.40833333,
+            "source": "https://en.wikipedia.org/?curid=10160410"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Petřín Hill",
+        "description": "Walk through the hillside gardens or take the funicular for an easier ascent.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://pid.cz/en/funicular/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Petřín Hill",
+            "lat": 50.08361111,
+            "lon": 14.39527778,
+            "source": "https://en.wikipedia.org/?curid=8472768"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Vyšehrad",
+        "description": "Walk the fortress ramparts above the Vltava, then visit the basilica and cemetery. This is my first quieter pick in Prague.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/objevujte/vysehrad/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://prague.eu/en/home/information/practical-information/accessible-prague/vysehrad-without-barriers/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Vyšehrad",
+            "lat": 50.06416667,
+            "lon": 14.41944444,
+            "source": "https://en.wikipedia.org/?curid=831652"
+          },
+          {
+            "name": "Basilica of St. Peter and St. Paul",
+            "lat": 50.06436,
+            "lon": 14.41779,
+            "source": "https://en.wikipedia.org/?curid=1178117"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Nový Svět",
+        "description": "A small cluster of cobbled lanes and cottages close to the castle. It’s an easy detour after your visit.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/objevujte/novy-svet-new-world/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Nový Svět",
+            "lat": 50.0909168,
+            "lon": 14.3914434,
+            "source": "https://www.openstreetmap.org/way/27167049"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Vrtba Garden",
+        "description": "A terraced Baroque garden with views over Malá Strana’s rooftops.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/objevujte/vrtba-garden-vrtbovska-zahrada/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Vrtba Garden",
+            "lat": 50.08642222,
+            "lon": 14.40233333,
+            "source": "https://en.wikipedia.org/?curid=55487930"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Walk from the riverfront up to Karlov",
+        "description": "Follow part of Prague City Tourism’s route through the Botič valley and up to a hilltop most visitors pass by. It pairs well with Vyšehrad.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://prague.eu/en/vysehrad-czech-history-uphill-and-downhill/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Palackého náměstí",
+            "lat": 50.0729562,
+            "lon": 14.4147484,
+            "source": "https://www.openstreetmap.org/relation/4262227"
+          },
+          {
+            "name": "Karlov",
+            "lat": 50.06861111,
+            "lon": 14.42833333,
+            "source": "https://en.wikipedia.org/?curid=57526466"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "poland",
+    "city": "Kraków",
+    "country": "Poland",
+    "intro": "Explore the Old Town, Kazimierz and Podgórze, and set aside time for visits outside the city.",
+    "center": [
+      50.0617,
+      19.9373
+    ],
+    "hero": {
+      "src": "/assets/poland.webp",
+      "small": "/assets/poland-small.webp",
+      "alt": "The arched Cloth Hall on Kraków’s Main Market Square",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:20200516_Sukiennice_w_Krakowie_0909_9963.jpg",
+      "title": "20200516 Sukiennice w Krakowie 0909 9963.jpg"
+    },
+    "quietPhoto": {
+      "src": "/assets/poland-quiet.webp",
+      "small": null,
+      "alt": "Tyniec Abbey above the Vistula",
+      "author": "Denrike",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:2024_Opactwo_Benedyktyn%C3%B3w_w_Ty%C5%84cu_4.jpg",
+      "title": "2024 Opactwo Benedyktynów w Tyńcu 4.jpg"
+    },
+    "quietRank": 10,
+    "plan": null,
+    "items": [
+      {
+        "rank": 1,
+        "name": "Wawel Castle and Cathedral",
+        "description": "Start on Wawel Hill for Poland’s royal history and views over the Vistula.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/museums-in-krakow/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://visitkrakow.com/sightseeing-in-krakow/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Wawel Castle",
+            "lat": 50.05388889,
+            "lon": 19.93472222,
+            "source": "https://en.wikipedia.org/?curid=1988124"
+          },
+          {
+            "name": "Wawel Cathedral",
+            "lat": 50.0546,
+            "lon": 19.9354,
+            "source": "https://en.wikipedia.org/?curid=1132032"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Main Market Square and St. Mary’s Basilica",
+        "description": "See the Cloth Hall and make time for the carved altarpiece inside the basilica.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/krakow-old-town-area-guide/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.hanse.org/en/tourist/krakau"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Main Market Square",
+            "lat": 50.06216,
+            "lon": 19.93818,
+            "source": "https://www.openstreetmap.org/?mlat=50.06216&mlon=19.93818#map=19/50.06216/19.93818"
+          },
+          {
+            "name": "Cloth Hall",
+            "lat": 50.0617012,
+            "lon": 19.9373511,
+            "source": "https://www.openstreetmap.org/way/23256528"
+          },
+          {
+            "name": "St. Mary’s Basilica",
+            "lat": 50.06166667,
+            "lon": 19.93916667,
+            "source": "https://en.wikipedia.org/?curid=528149"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Explore Kazimierz",
+        "description": "Visit the historic synagogues around Szeroka Street, then stay in the neighborhood for dinner.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/jewish-krakow/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Szeroka Street",
+            "lat": 50.05141,
+            "lon": 19.94857,
+            "source": "https://en.wikipedia.org/?curid=8842909"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Schindler’s Factory Museum",
+        "description": "Set aside time for the exhibition on life in Kraków under Nazi occupation.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/museums-in-krakow/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://visitkrakow.com/podgorze-and-zablocie-area-guide/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Schindler’s Factory Museum",
+            "lat": 50.0474,
+            "lon": 19.96175,
+            "source": "https://en.wikipedia.org/?curid=42102804"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Auschwitz-Birkenau Memorial",
+        "description": "Give the memorial its own day and reserve directly through the museum.",
+        "quiet": false,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.auschwitz.org/en/visiting/guided-tours-for-individual-visitors/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.auschwitz.org/en/museum/news/museum-appeals-to-visitors-to-be-cautious-about-external-tour-offers%2C1809.html"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Auschwitz I Visitor Services Center",
+            "lat": 50.029787,
+            "lon": 19.204869,
+            "source": "https://www.auschwitz.org/en/visiting/getting-to-the-museum/"
+          },
+          {
+            "name": "Birkenau",
+            "lat": 50.0346203,
+            "lon": 19.1807846,
+            "source": "https://www.openstreetmap.org/node/8810080006"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Wieliczka Salt Mine",
+        "description": "A half-day excursion for underground chambers and a chapel carved from salt.",
+        "quiet": false,
+        "dayTrip": true,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/krakow-weekend-itinerary/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://api.kopalnia.pl/storage/2020/4/rules-and-regulations-for-visiting-the-wieliczka-salt-mine.pdf#page=1"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Wieliczka Salt Mine",
+            "lat": 49.97916667,
+            "lon": 20.06388889,
+            "source": "https://en.wikipedia.org/?curid=5522313"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Rynek Underground Museum",
+        "description": "Go beneath the main square to see archaeological remains of medieval Kraków.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/rynek-underground-museum/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.poland.travel/en/krakow-2/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Rynek Underground Museum",
+            "lat": 50.06202,
+            "lon": 19.93776,
+            "source": "https://en.wikipedia.org/?curid=28203326"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Podgórze and Krakus Mound",
+        "description": "Visit Ghetto Heroes Square, then give yourself time to walk up to the mound for a broad view over the city.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://visitkrakow.com/podgorze-and-zablocie-area-guide/"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.krakow.com/guides/krakow-three-day-itinerary"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Ghetto Heroes Square",
+            "lat": 50.0465237,
+            "lon": 19.9542679,
+            "source": "https://www.openstreetmap.org/relation/14579005"
+          },
+          {
+            "name": "Krakus Mound",
+            "lat": 50.0380822,
+            "lon": 19.958435,
+            "source": "https://www.openstreetmap.org/node/288621733"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Nowa Huta",
+        "description": "Take the tram to Plac Centralny and explore the monumental architecture of a planned socialist district.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.krakow.pl/aktualnosci/200891%2C31%2Ckomunikat%2Cte_miejsca_w_krakowie_warto_odwiedzic.html"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.dziswkrakowie.pl/en/attractions/krakow"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Plac Centralny",
+            "lat": 50.0718815,
+            "lon": 20.0380667,
+            "source": "https://www.openstreetmap.org/way/157627315"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Tyniec Abbey",
+        "description": "A Benedictine abbey perched above the Vistula, worth the outing if you want a slower afternoon outside central Kraków.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.dziswkrakowie.pl/en/attractions/krakow"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Tyniec Abbey",
+            "lat": 50.018953,
+            "lon": 19.802114,
+            "source": "https://www.coe.int/en/web/cultural-routes/-/benedictine-abbey-of-tyniec"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "italy",
+    "city": "Rome",
+    "country": "Italy",
+    "intro": "Pair ancient sites with neighborhood walks, art collections and green spaces across Rome.",
+    "center": [
+      41.895,
+      12.485
+    ],
+    "hero": {
+      "src": "/assets/italy.webp",
+      "small": "/assets/italy-small.webp",
+      "alt": "The arched exterior of the Colosseum in Rome",
+      "author": "FeaturedPics",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+      "title": "Colosseo 2020.jpg"
+    },
+    "quietPhoto": {
+      "src": "/assets/italy-quiet.webp",
+      "small": null,
+      "alt": "Roman aqueduct arches in the Park of the Aqueducts",
+      "author": "Maurizio Moro5153",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Parco_degli_Acquedotti_Roma.jpg",
+      "title": "Parco degli Acquedotti Roma.jpg"
+    },
+    "quietRank": 7,
+    "plan": null,
+    "items": [
+      {
+        "rank": 1,
+        "name": "Colosseum, Roman Forum, and Palatine Hill",
+        "description": "Give all three a morning. The Forum and Palatine add the context that makes the Colosseum visit worthwhile.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://turismoroma.it/en/places/colosseum-archaeological-park"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Colosseum",
+            "lat": 41.8903,
+            "lon": 12.4922,
+            "source": "https://en.wikipedia.org/?curid=49603"
+          },
+          {
+            "name": "Roman Forum",
+            "lat": 41.8922,
+            "lon": 12.4852,
+            "source": "https://en.wikipedia.org/?curid=92894"
+          },
+          {
+            "name": "Palatine Hill",
+            "lat": 41.88833333,
+            "lon": 12.48694444,
+            "source": "https://en.wikipedia.org/?curid=159890"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "Vatican Museums, Sistine Chapel, and St. Peter’s Basilica",
+        "description": "Set aside at least half a day and reserve the museums through the official portal.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei.html"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Vatican Museums",
+            "lat": 41.9064,
+            "lon": 12.4544,
+            "source": "https://en.wikipedia.org/?curid=229765"
+          },
+          {
+            "name": "Sistine Chapel",
+            "lat": 41.90305556,
+            "lon": 12.45444444,
+            "source": "https://en.wikipedia.org/?curid=77698"
+          },
+          {
+            "name": "St. Peter’s Basilica",
+            "lat": 41.90222222,
+            "lon": 12.45333333,
+            "source": "https://en.wikipedia.org/?curid=73188"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Pantheon, Piazza Navona, and Trevi Fountain",
+        "description": "Link the three on one walk through the historic center. Go early if you want more space at Trevi.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Piazza Navona",
+            "lat": 41.899,
+            "lon": 12.4731,
+            "source": "https://en.wikipedia.org/?curid=634993"
+          },
+          {
+            "name": "Pantheon",
+            "lat": 41.8986,
+            "lon": 12.4768,
+            "source": "https://en.wikipedia.org/?curid=340002"
+          },
+          {
+            "name": "Trevi Fountain",
+            "lat": 41.90083333,
+            "lon": 12.48305556,
+            "source": "https://en.wikipedia.org/?curid=335740"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "Borghese Gallery and Villa Borghese",
+        "description": "See Bernini’s sculptures, then spend some time in the park. Reserve the gallery in advance.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.turismoroma.it/sites/default/files/Mappa_Roma_2026_strappo%20rev%20giugno%202026.pdf.crdownload#page=2"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://rometraveller.com/booking-ahead/"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Borghese Gallery",
+            "lat": 41.9142,
+            "lon": 12.4922,
+            "source": "https://en.wikipedia.org/?curid=736555"
+          },
+          {
+            "name": "Pincio Terrace, Villa Borghese",
+            "lat": 41.91095,
+            "lon": 12.47808,
+            "source": "https://www.turismoroma.it/en/places/pincio"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Trastevere and the Janiculum",
+        "description": "Go up to the Janiculum for the view, then walk down into Trastevere for dinner.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.turismoroma.it/en/itineraries/rome-four-days-four-faces-eternal-city"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.atac.roma.it/docs/default-source/mappe-tpl/mappa-roma-centro.pdf#page=1"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Janiculum",
+            "lat": 41.89166667,
+            "lon": 12.46111111,
+            "source": "https://en.wikipedia.org/?curid=743552"
+          },
+          {
+            "name": "Santa Maria in Trastevere",
+            "lat": 41.88944444,
+            "lon": 12.46972222,
+            "source": "https://en.wikipedia.org/?curid=1744796"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Capitoline Museums",
+        "description": "See the ancient sculpture collection and look out over the Forum from Capitoline Hill.",
+        "quiet": false,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.turismoroma.it/en/itineraries/rome-72-hours"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://romeauthority.com/en/articles/best-museums-rome"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Capitoline Museums",
+            "lat": 41.8931,
+            "lon": 12.4828,
+            "source": "https://en.wikipedia.org/?curid=2388402"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Park of the Aqueducts",
+        "description": "Walk through open parkland beneath Roman aqueduct arches. I’d go late in the afternoon for the light.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://turismoroma.it/en/places/park-aqueducts"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Park of the Aqueducts",
+            "lat": 41.847,
+            "lon": 12.562,
+            "source": "https://en.wikipedia.org/?curid=13805255"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Centrale Montemartini",
+        "description": "Ancient Roman sculptures displayed alongside the engines of a former power plant. This is the most unusual museum on the list.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://centralemontemartini.org/en/node/1011799"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.turismoroma.it/en/places/centrale-montemartini"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Centrale Montemartini",
+            "lat": 41.867049,
+            "lon": 12.478972,
+            "source": "https://www.centralemontemartini.org/it/informazioni_pratiche/orari_e_indirizzi/centrale_montemartini"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "Basilica of San Clemente",
+        "description": "Descend from the present basilica into an earlier church and then into Roman-era structures below, a short walk from the Colosseum.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://www.atac.roma.it/docs/default-source/mappe-tpl/mappa-roma-centro.pdf#page=1"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Basilica of San Clemente",
+            "lat": 41.88944444,
+            "lon": 12.4975,
+            "source": "https://en.wikipedia.org/?curid=634901"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "Quartiere Coppedè",
+        "description": "A small architectural district of turrets, ornate façades, and a fountain ringed with sculpted frogs.",
+        "quiet": true,
+        "dayTrip": false,
+        "sources": [
+          {
+            "label": "Source",
+            "url": "https://tour.roma.it/it/roma/cosa-vedere/dettagli/quartiere-coppede"
+          },
+          {
+            "label": "Source 2",
+            "url": "https://www.turismoroma.it/en/places/quartiere-copped%C3%A8"
+          }
+        ],
+        "pins": [
+          {
+            "name": "Fountain of the Frogs",
+            "lat": 41.9187196,
+            "lon": 12.5023882,
+            "source": "https://www.openstreetmap.org/node/1387910036"
+          }
+        ]
+      }
+    ]
+  }
+]
