@@ -3,7 +3,8 @@ const destinations = await fetch('/assets/trip.json').then(response => response.
 const segment = location.pathname.split('/')[1].replace(/\.html$/, '');
 const destination = destinations.find(stop => stop.id === segment);
 const tripMap = segment === 'map';
-const mapPage = destination || tripMap;
+const haunted = Boolean(destination && new URLSearchParams(location.search).get('view') === 'haunted');
+const mapPage = (destination && !haunted) || tripMap;
 const app = document.querySelector('#app');
 const esc = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const icon = name => '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ({
@@ -19,14 +20,14 @@ const image = (photo, eager = false, card = false) => photo ? '<img src="' + esc
 const badge = item => (item.quiet ? '<span class="badge quiet">◇ Quieter pick</span>' : '') + (item.dayTrip ? '<span class="badge excursion">Day trip</span>' : '');
 const decorate = text => esc(text).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
 const navigation = destinations.map(stop => '<a href="' + href(stop) + '" ' + (stop === destination ? 'aria-current="page"' : '') + '>' + stop.city + '</a>').join('');
-document.title = (destination ? destination.city + ', ' + destination.country + ' | ' : tripMap ? 'Trip Map | ' : '') + 'Edinburgh to Rome';
+document.title = (destination ? (haunted ? 'Haunted history in ' : '') + destination.city + ', ' + destination.country + ' | ' : tripMap ? 'Trip Map | ' : '') + 'Edinburgh to Rome';
 document.querySelector('header').innerHTML = '<div class="nav wrap"><a class="brand" href="/">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><nav aria-label="Main navigation"><details class="menu"><summary>Destinations <span aria-hidden="true">⌄</span></summary><div>' + navigation + '</div></details><a class="nav-map" href="/map/" ' + (tripMap ? 'aria-current="page"' : '') + '>' + icon('map') + ' Trip map</a></nav></div>';
 document.querySelector('footer').innerHTML = '<div class="wrap footer-top"><a class="brand" href="/">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><p>April–May 2027</p><a href="/map/">Trip map</a></div><div class="wrap"><details class="credits"><summary>Photography credits</summary><ul>' + destinations.flatMap(stop => [stop.hero, stop.quietPhoto].filter(Boolean)).map(photo => '<li>' + esc(photo.title) + ' · ' + credit(photo) + '</li>').join('') + '</ul></details></div>';
 
 function hero(stop) {
   return '<section class="hero ' + (stop ? 'local-hero' : 'home-hero') + '">' + image((stop || destinations[0]).hero, true) +
     '<div class="hero-shade"></div><div class="wrap hero-copy">' +
-    (stop ? '<p class="eyebrow">' + stop.country + ' <span> / </span> April–May 2027</p><h1>' + stop.city + '</h1><p class="hero-intro">' + stop.intro + '</p><div class="hero-actions"><a class="button primary" href="#recommendations">Explore the guide</a><a class="button ghost" href="#local-map">' + icon('map') + ' Local map</a></div>' :
+    (stop ? '<p class="eyebrow">' + stop.country + ' <span> / </span> April–May 2027</p><h1>' + stop.city + '</h1><p class="hero-intro">' + stop.intro + '</p><div class="hero-actions">' + (haunted ? '<a class="button primary" href="#haunted-history">Browse haunted history</a><a class="button ghost" href="' + href(stop) + '">City guide</a>' : '<a class="button primary" href="#recommendations">Explore the guide</a><a class="button ghost" href="#local-map">' + icon('map') + ' Local map</a>') + '</div>' :
       '<p class="eyebrow"><span></span> A SPRING JOURNEY THROUGH EUROPE</p><h1>Edinburgh <em>to</em><br> Rome</h1><p class="hero-intro">Six destinations, from Scotland’s capital to the heart of Italy. Explore 60 places to visit along the way.</p><div class="hero-actions"><a class="button primary" href="#destinations">Explore destinations</a><a class="button ghost" href="/map/">' + icon('map') + ' Open trip map</a></div>') +
     '</div><span class="photo-tag">' + icon('pin') + ' ' + (stop || destinations[0]).city + ', ' + (stop || destinations[0]).country + '</span></section>';
 }
@@ -53,17 +54,38 @@ function recommendation(item) {
 }
 function local() {
   const next = destinations[destinations.indexOf(destination) + 1];
-  return hero(destination) + '<section class="wrap local-layout" id="recommendations"><div><p class="eyebrow">THE GUIDE</p><h2>Things to do in ' + destination.city + '</h2>' + toggle() + '<p id="result-count" aria-live="polite"></p>' +
+  return '<section class="wrap local-layout" id="recommendations"><div><p class="eyebrow">THE GUIDE</p><h2>Things to do in ' + destination.city + '</h2>' + toggle() + '<p id="result-count" aria-live="polite"></p>' +
   (destination.plan ? '<aside class="plan"><h3>Three days based in Interlaken</h3><p>' + decorate(destination.plan) + '</p></aside>' : '') +
   '<div class="recommendations">' + destination.items.map(recommendation).join('') + '</div></div><aside class="local-map" id="local-map"><p class="eyebrow">EXPLORE BY LOCATION</p><h2>' + destination.city + ' map</h2>' + mapPanel() + '</aside></section>' +
   '<div class="wrap next-stop"><a href="/#destinations">All destinations</a>' + (next ? '<a href="' + href(next) + '">Next stop · ' + next.city + '</a>' : '<a href="/map/">Trip map</a>') + '</div>';
+}
+function cityTabs() {
+  const url = href(destination);
+  return '<div class="city-tab-bar" id="city-sections"><nav class="wrap city-tabs" aria-label="' + destination.city + ' guide sections">' +
+    '<a href="' + url + '#city-sections" ' + (!haunted ? 'aria-current="page"' : '') + '>City guide</a>' +
+    '<a href="' + url + '?view=haunted#city-sections" ' + (haunted ? 'aria-current="page"' : '') + '>Haunted history</a></nav></div>';
+}
+function hauntedHistory() {
+  const links = entry => entry.links.map(link =>
+    '<a href="' + esc(link.url) + '" target="_blank" rel="noopener">' + esc(link.label) + '</a>').join('');
+  const group = (title, entries) => '<section class="haunted-group"><h3>' + title + '</h3><div class="haunted-grid">' +
+    entries.map(entry => '<article class="haunted-card"><p class="haunted-kind">' + esc(entry.kind) +
+      '</p><h4>' + esc(entry.name) + '</h4><p class="haunted-area">' + icon('pin') + esc(entry.area) +
+      '</p><p>' + esc(entry.description) + '</p>' +
+      (entry.transport ? '<p class="haunted-transport"><strong>Getting there</strong> ' + esc(entry.transport) + '</p>' : '') +
+      '<div class="haunted-links">' + links(entry) + '</div></article>').join('') + '</div></section>';
+  const entries = destination.haunted;
+  return '<section class="wrap haunted-page" id="haunted-history"><p class="eyebrow">HISTORY & FOLKLORE</p><h2>Haunted history</h2>' +
+    '<p class="haunted-intro">Ghost tours, local legends, and places with a darker history. Check the linked operators for April–May 2027 departures.</p>' +
+    group('In and around ' + destination.city, entries.filter(entry => !entry.excursion)) +
+    group('Excursions from ' + destination.city, entries.filter(entry => entry.excursion)) + '</section>';
 }
 function fullMap() {
   return '<section class="wrap trip-map-page"><p class="eyebrow">APRIL–MAY 2027</p><h1>Trip map</h1><p class="map-intro">Choose a destination on the map or in the filter to see its recommendations.</p><div class="map-controls"><label>Destination <select id="destination-filter"><option value="">All destinations</option>' +
     destinations.map(stop => '<option value="' + stop.id + '">' + stop.city + ', ' + stop.country + '</option>').join('') +
     '</select></label>' + toggle() + '</div><div class="trip-map-layout"><section class="trip-places" aria-label="Recommendations"><h2>Places on the trip</h2><p id="result-count" aria-live="polite"></p><div id="trip-list"></div></section><section class="trip-map-map" aria-label="Map">' + mapPanel() + '</section></div></section>';
 }
-app.innerHTML = destination ? local() : tripMap ? fullMap() : home();
+app.innerHTML = destination ? hero(destination) + cityTabs() + (haunted ? hauntedHistory() : local()) : tripMap ? fullMap() : home();
 
 if (mapPage) {
   const quiet = document.querySelector('#quiet-only');
@@ -157,3 +179,6 @@ if (!mapPage && location.hash === '#destinations') document.querySelector('#dest
 
 
 
+if (destination && ['#city-sections', '#haunted-history'].includes(location.hash)) {
+  requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
+}

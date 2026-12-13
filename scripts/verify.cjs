@@ -92,6 +92,23 @@ async function checkLocal(page, stop) {
   await checkWidth(page);
 }
 
+async function checkHaunted(page, stop) {
+  await page.goto(`${base}/${stop.id}/`);
+  const tabs = page.getByRole('navigation', { name: `${stop.city} guide sections` });
+  await tabs.getByRole('link', { name: 'Haunted history' }).click();
+  assert.equal(new URL(page.url()).searchParams.get('view'), 'haunted');
+  await page.getByRole('heading', { name: 'Haunted history', exact: true }).waitFor();
+  assert.equal(await tabs.getByRole('link', { name: 'Haunted history' }).getAttribute('aria-current'), 'page');
+  assert.equal(await page.locator('.haunted-card').count(), stop.haunted.length);
+  assert.equal(await page.locator('.haunted-transport').count(), stop.haunted.filter(entry => entry.excursion).length);
+  assert.equal(await page.locator('.haunted-links a').count(), stop.haunted.reduce((total, entry) => total + entry.links.length, 0));
+  assert.equal(await page.locator('#map-panel').count(), 0);
+  await checkWidth(page);
+  await tabs.getByRole('link', { name: 'City guide', exact: true }).click();
+  await page.locator('.recommendation').first().waitFor();
+  assert.equal(await page.locator('.recommendation').count(), 10);
+}
+
 async function checkTripMap(page, stops) {
   await page.goto(`${base}/map/`);
   const filter = page.getByRole('combobox', { name: /^Destination\b/ });
@@ -128,7 +145,7 @@ async function main() {
   const response = await fetch(`${base}/assets/trip.json`);
   assert.ok(response.ok, 'Shared data loaded');
   const stops = await response.json();
-  const guide = fs.readFileSync(path.join(__dirname, '../../Edinburgh-to-Rome-Travel-Guide.md'), 'utf8');
+  const guide = fs.readFileSync(path.join(__dirname, '../Edinburgh-to-Rome-Travel-Guide.md'), 'utf8');
   const pinCount = checkSourceData(guide, stops);
   const browser = await chromium.launch({ channel: 'msedge' });
   try {
@@ -165,9 +182,10 @@ async function main() {
         await checkLocal(page, stop);
         console.log(`${name}: ${stop.city} passed`);
       }
+      for (const stop of stops) await checkHaunted(page, stop);
       await checkTripMap(page, stops);
       assert.deepEqual(errors, [], 'No uncaught browser exceptions');
-      console.log(`${name}: 6 destinations, 60 card-to-pin round trips, ${pinCount} pins, 21 quieter picks, trip map, images, and navigation passed`);
+      console.log(`${name}: 6 destinations, 60 card-to-pin round trips, ${pinCount} pins, 21 quieter picks, trip map, images, haunted history tabs, and navigation passed`);
       await page.close();
     }
   } finally {

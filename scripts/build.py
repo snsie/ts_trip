@@ -20,10 +20,12 @@ def read_json(name):
     return json.loads((ROOT / "scripts" / name).read_text(encoding="utf-8-sig"))
 
 def build():
-    guide = (ROOT.parent / "Edinburgh-to-Rome-Travel-Guide.md").read_text(encoding="utf-8-sig")
+    guide = (ROOT / "Edinburgh-to-Rome-Travel-Guide.md").read_text(encoding="utf-8-sig")
     specs = (ROOT / "scripts/places.txt").read_text(encoding="utf-8-sig").splitlines()
     checked = read_json("coordinates.json")
     photos = read_json("photo-cache.json")
+    haunted = read_json("haunted-history.json")
+    assert set(haunted) == {dest[0] for dest in DESTS}
     sections = re.split(r"^## ", guide, flags=re.M)[1:]
     assert len(specs) == 60 and len(sections) == 6
     destinations = []
@@ -55,8 +57,10 @@ def build():
             for key in ("src", "small"):
                 if photo.get(key):
                     assert (ROOT / "dist" / photo[key].lstrip("/")).is_file(), photo[key]
+        assert any(entry["excursion"] for entry in haunted[slug]), city
+        assert any(not entry["excursion"] for entry in haunted[slug]), city
         destinations.append(dict(id=slug, city=city, country=country, intro=intro, center=CENTERS[index],
-            hero=hero, quietPhoto=quiet_photo, quietRank=quiet_rank, plan=plan, items=items))
+            hero=hero, quietPhoto=quiet_photo, quietRank=quiet_rank, plan=plan, items=items, haunted=haunted[slug]))
     assert sum(item["quiet"] for d in destinations for item in d["items"]) == 21
     assert destinations[2]["plan"]
     target = ROOT / "dist/assets/trip.json"

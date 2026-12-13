@@ -153,3 +153,26 @@ select{color:var(--ink);background:var(--white);border:1px solid #a9bdb1;border-
 
 @media(max-width:425px){.nav{gap:8px}.nav .brand{font-size:15px}.nav .brand svg{width:19px;height:19px}.nav nav{font-size:12px;gap:7px}.nav-map{padding:6px}}
 @media(max-width:365px){.nav .brand{font-size:14px}.nav-map svg{display:none}}
+.city-tab-bar{background:var(--white);border-bottom:1px solid var(--line)}
+.city-tabs{display:flex;gap:6px;align-items:stretch}
+.city-tabs a{text-decoration:none;padding:15px 17px 13px;border-bottom:3px solid transparent;font-weight:700;color:var(--muted);font-size:15px}
+.city-tabs a:hover{background:#eeeee7;color:var(--ink)}
+.city-tabs a[aria-current="page"]{color:var(--ink);border-color:var(--green)}
+.city-tabs a[href*="view=haunted"][aria-current="page"]{color:#573b52;border-color:#82617a}
+.haunted-page{padding-block:42px 58px}
+.haunted-page .eyebrow{color:#6a4962}
+.haunted-intro{color:var(--muted);max-width:620px;margin:10px 0 0}
+.haunted-group{margin-top:34px}
+.haunted-group h3{font-size:clamp(25px,3vw,36px);margin-bottom:15px}
+.haunted-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.haunted-card{display:flex;flex-direction:column;gap:9px;background:var(--white);border:1px solid var(--line);border-top:3px solid #a58ba0;border-radius:8px;padding:19px 22px}
+.haunted-card h4{font:500 26px/1.18 var(--serif);margin:0}
+.haunted-card p{margin:0}
+.haunted-kind{color:#6a4962;font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.haunted-area{color:var(--muted);display:flex;align-items:center;gap:6px;font-size:14px}
+.haunted-area svg{width:16px;height:16px;flex:none}
+.haunted-transport{background:#f0ebe9;padding:8px 10px;color:#493f48;font-size:14px;border-radius:4px}
+.haunted-transport strong{margin-right:4px}
+.haunted-links{margin-top:auto;padding-top:3px;display:flex;gap:6px 14px;flex-wrap:wrap}
+.haunted-links a{color:var(--green);font-weight:700;font-size:14px;text-underline-offset:3px}
+@media(max-width:650px){.haunted-grid{grid-template-columns:1fr}.haunted-page{padding-block:29px 37px}.haunted-card{padding:16px}}

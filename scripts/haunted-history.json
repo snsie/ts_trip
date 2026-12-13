@@ -1,0 +1,349 @@
+﻿{
+  "scotland": [
+    {
+      "name": "Haunted Underground at the Blair Street Vaults",
+      "area": "Old Town, Edinburgh",
+      "kind": "Ghost walking tour",
+      "description": "Descend into the chambers beneath South Bridge on a guided walk that pairs the history of the vaults with stories of reported hauntings.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Mercat Tours",
+          "url": "https://www.mercattours.com/tours/ghost-tours/view-tour/haunted-underground"
+        }
+      ]
+    },
+    {
+      "name": "The Real Mary King’s Close",
+      "area": "Royal Mile, Edinburgh",
+      "kind": "Underground history",
+      "description": "Walk through a preserved close beneath the Royal Mile and learn how residents lived through Edinburgh’s plague outbreaks.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Official underground tour",
+          "url": "https://www.realmarykingsclose.com/experience"
+        }
+      ]
+    },
+    {
+      "name": "Greyfriars Kirkyard",
+      "area": "Old Town, Edinburgh",
+      "kind": "Burial ground and ghost lore",
+      "description": "Greyfriars is a historic burial ground associated with the Mackenzie Poltergeist story. Edinburgh’s tourism office lists guided walks that tell the legend in the kirkyard.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Forever Edinburgh’s tour guide",
+          "url": "https://edinburgh.org/things-to-do/tours/ghost-and-underground-tours-in-edinburgh/"
+        }
+      ]
+    },
+    {
+      "name": "Rosslyn Chapel and the Borders",
+      "area": "Roslin, Midlothian",
+      "kind": "Chapel and legends",
+      "description": "Look closely at the chapel’s medieval stone carvings. Stories linking it to the Holy Grail and Knights Templar are part of its folklore and popular reputation.",
+      "excursion": true,
+      "transport": "A guided coach outing from Edinburgh combines Rosslyn Chapel with the Scottish Borders and Hadrian’s Wall.",
+      "links": [
+        {
+          "label": "Rosslyn Chapel",
+          "url": "https://www.rosslynchapel.com/"
+        },
+        {
+          "label": "Coach tour from Edinburgh",
+          "url": "https://www.heartofscotlandtours.co.uk/our-tours/tours-timetable/rosslyn-chapel-the-borders-and-hadrians-wall/"
+        }
+      ]
+    }
+  ],
+  "england": [
+    {
+      "name": "The Ghost Bus Tour",
+      "area": "Central London",
+      "kind": "Theatrical bus tour",
+      "description": "A theatrical sightseeing ride with stories of executions, crimes, and supposed hauntings. Pick it for the performance and city views.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Visit London’s tour listing",
+          "url": "https://www.visitlondon.com/things-to-do/place/6462387-the-ghost-bus-tours"
+        }
+      ]
+    },
+    {
+      "name": "The Old Operating Theatre Museum",
+      "area": "London Bridge",
+      "kind": "Medical history",
+      "description": "Visit the surviving nineteenth-century operating theatre in a former church attic and learn how surgery was practiced before modern anaesthesia.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Museum history",
+          "url": "https://oldoperatingtheatre.com/about-us/"
+        }
+      ]
+    },
+    {
+      "name": "Bethlem Museum of the Mind",
+      "area": "Beckenham, Greater London",
+      "kind": "Psychiatric history",
+      "description": "A public museum on the grounds of Bethlem Royal Hospital uses art and archives to explore the history of mental healthcare and the experiences of people who received it.",
+      "excursion": true,
+      "transport": "Take a train to East Croydon, then a bus to the museum. Follow the museum’s directions to the public entrance.",
+      "links": [
+        {
+          "label": "About the museum",
+          "url": "https://museumofthemind.org.uk/about"
+        },
+        {
+          "label": "Museum travel directions",
+          "url": "https://museumofthemind.org.uk/visit"
+        }
+      ]
+    },
+    {
+      "name": "Hampton Court Palace and the Haunted Gallery",
+      "area": "East Molesey, Surrey",
+      "kind": "Palace and ghost lore",
+      "description": "Historic Royal Palaces recounts the legend of Catherine Howard’s ghost in the Haunted Gallery. The palace also offers a chance to explore the Tudor court where she lived.",
+      "excursion": true,
+      "transport": "A coach outing from London visits Hampton Court and Windsor. The palace visit and any separately offered ghost tour have their own itineraries.",
+      "links": [
+        {
+          "label": "Historic Royal Palaces",
+          "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/historic-hauntings-at-hampton-court-palace/"
+        },
+        {
+          "label": "Coach tour from London",
+          "url": "https://www.goldentours.com/windsor-castle-tours/windsor-castle-and-hampton-court-palace"
+        }
+      ]
+    }
+  ],
+  "switzerland": [
+    {
+      "name": "Interlaken Castle and former monastery",
+      "area": "Central Interlaken",
+      "kind": "Medieval history",
+      "description": "See the surviving monastery and castle church in town. The complex later housed a bailiff, adding a second chapter to the site’s religious history.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Interlaken Tourism",
+          "url": "https://www.interlaken.swiss/en/experiences/poi/monastery-and-interlaken-castle"
+        }
+      ]
+    },
+    {
+      "name": "Hardermannli rock face",
+      "area": "Harder, above Interlaken",
+      "kind": "Local folklore",
+      "description": "Look for the face in the rock above town. The Hardermannli legend is part of the tradition behind Interlaken’s winter procession, and the rock itself is the spring outing here.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Interlaken folklore and tradition",
+          "url": "https://www.interlaken.swiss/en/planning/events/top-events/harder-potschete"
+        }
+      ]
+    },
+    {
+      "name": "St. Beatus Caves",
+      "area": "Sundlauenen, Lake Thun",
+      "kind": "Caves and dragon legend",
+      "description": "Walk through the limestone caves and hear the local legend of St. Beatus driving a dragon from its lair.",
+      "excursion": true,
+      "transport": "Local bus 21 connects Interlaken with the caves. Pair the visit with Thun on the same route.",
+      "links": [
+        {
+          "label": "Caves and bus directions",
+          "url": "https://www.interlaken.swiss/en/experiences/poi/st-beatus-caves"
+        }
+      ]
+    },
+    {
+      "name": "Thun Castle",
+      "area": "Thun, Lake Thun",
+      "kind": "Medieval castle",
+      "description": "Explore the medieval keep and its history museum, including the surviving Knights’ Hall.",
+      "excursion": true,
+      "transport": "Local bus 21 runs from Interlaken toward Thun. Walk up to the castle from the town center.",
+      "links": [
+        {
+          "label": "Thun Castle visitor information",
+          "url": "https://www.interlaken.swiss/en/experiences/poi/thun-castle"
+        },
+        {
+          "label": "Bus operator",
+          "url": "https://www.stibus.ch/"
+        }
+      ]
+    }
+  ],
+  "czechia": [
+    {
+      "name": "Ghosts, Legends & Dungeon Tour",
+      "area": "Old Town, Prague",
+      "kind": "Ghost walking tour",
+      "description": "Hear Prague legends on a guided walk that goes into the medieval underground. Choose the tour for its storytelling and subterranean setting.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Prague Underground Tours",
+          "url": "https://www.prague-underground-tours.com/tours/ghosts-legends-dungeon-tour/"
+        }
+      ]
+    },
+    {
+      "name": "Secrets of the Medieval Underground",
+      "area": "Old Town Hall, Prague",
+      "kind": "Underground history",
+      "description": "Explore chambers beneath the Old Town Hall on a history-led tour of earlier street levels and the lanes around the square.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Prague City Tourism",
+          "url": "https://prague.eu/en/produkt/medieval-underground-5/"
+        }
+      ]
+    },
+    {
+      "name": "Museum of Prague Ghosts and Legends",
+      "area": "Malá Strana, Prague",
+      "kind": "Folklore museum",
+      "description": "A small museum devoted to Prague’s ghost stories and legends, with exhibits in the Lesser Town.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Prague City Tourism",
+          "url": "https://prague.eu/en/objevujte/museum-of-prague-ghosts-and-legends-muzeum-prazskych-povesti-a-strasidel/"
+        }
+      ]
+    },
+    {
+      "name": "Sedlec Ossuary",
+      "area": "Kutná Hora–Sedlec",
+      "kind": "Historic ossuary",
+      "description": "Visit the Church of All Saints’ ossuary, where human remains form part of the chapel’s decoration. Allow time for the adjoining cathedral if your itinerary includes it.",
+      "excursion": true,
+      "transport": "A private minivan excursion from Prague can include Sedlec and other stops in Kutná Hora.",
+      "links": [
+        {
+          "label": "Sedlec visitor information",
+          "url": "https://www.sedlec.info/en/ossuary/before-visiting/"
+        },
+        {
+          "label": "Minivan day trip from Prague",
+          "url": "https://prgvans.com/day-trips/kutna-hora/"
+        }
+      ]
+    }
+  ],
+  "poland": [
+    {
+      "name": "Macabre Kraków",
+      "area": "Old Town, Kraków",
+      "kind": "Ghost and legends walk",
+      "description": "A guided walk through the city’s darker stories, from local ghost lore to accounts of crimes and punishments.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Walkative tour details",
+          "url": "https://freewalkingtour.com/krakow/macabre-krakow/"
+        }
+      ]
+    },
+    {
+      "name": "Dragon’s Den at Wawel",
+      "area": "Wawel Hill, Kraków",
+      "kind": "Cave and folklore",
+      "description": "The cave beneath Wawel Hill is the setting of the city’s dragon legend. Wawel’s official route connects the cave with other stops that tell the story.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Wawel Castle’s dragon route",
+          "url": "https://wawel.krakow.pl/en/route/looking-for-the-dragon"
+        }
+      ]
+    },
+    {
+      "name": "Łokietek’s Cave and Ojców National Park",
+      "area": "Ojców, north of Kraków",
+      "kind": "Cave and royal legend",
+      "description": "Local tradition says King Władysław Łokietek hid in this cave and that a spider’s web over its entrance helped conceal him. The excursion also takes in the surrounding limestone landscape.",
+      "excursion": true,
+      "transport": "A private car or minibus tour from Kraków can combine the cave with other stops around Ojców.",
+      "links": [
+        {
+          "label": "Ojców local tours",
+          "url": "https://www.ojcow.pl/en/trips/tours-for-individual-tourists"
+        },
+        {
+          "label": "Minibus tour from Kraków",
+          "url": "https://abpoland.com/tours/ojcow-national-park-day-tour-from-krakow"
+        }
+      ]
+    }
+  ],
+  "italy": [
+    {
+      "name": "Rome Ghost Tour",
+      "area": "Historic center, Rome",
+      "kind": "Ghost walking tour",
+      "description": "An evening walk through central Rome with stories of supposed hauntings and the people around whom those legends grew.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Dark Side City Tours",
+          "url": "https://www.darksidecitytours.com/tour/rome-ghost-tour/"
+        }
+      ]
+    },
+    {
+      "name": "Museum and Crypt of the Capuchin Friars",
+      "area": "Via Veneto, Rome",
+      "kind": "Historic crypt",
+      "description": "Visit a series of chapels decorated with the bones of Capuchin friars. The museum sets the crypt in the context of the order and its religious traditions.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Turismo Roma",
+          "url": "https://turismoroma.it/en/node/222"
+        }
+      ]
+    },
+    {
+      "name": "Museo Laboratorio della Mente",
+      "area": "Monte Mario, Rome",
+      "kind": "Former psychiatric hospital",
+      "description": "In a pavilion of the former Santa Maria della Pietà psychiatric hospital, exhibits explore institutional care, exclusion, and patients’ experiences.",
+      "excursion": false,
+      "links": [
+        {
+          "label": "Museum information",
+          "url": "https://www.museodellamente.it/en/information/"
+        }
+      ]
+    },
+    {
+      "name": "Banditaccia Necropolis",
+      "area": "Cerveteri, Lazio",
+      "kind": "Etruscan burial site",
+      "description": "Follow lanes between Etruscan tombs, some built to resemble houses. A guided archaeological visit can help explain what the burial chambers reveal about daily life.",
+      "excursion": true,
+      "transport": "A private vehicle tour from Rome can combine Cerveteri with Ostia Antica.",
+      "links": [
+        {
+          "label": "Italian Ministry of Culture",
+          "url": "https://cultura.gov.it/luogo/necropoli-della-banditaccia"
+        },
+        {
+          "label": "Day tour from Rome",
+          "url": "https://www.stefanorometours.com/tours/ostiaanticacerveteri/"
+        }
+      ]
+    }
+  ]
+}
