@@ -24,6 +24,8 @@ def build():
     specs = (ROOT / "scripts/places.txt").read_text(encoding="utf-8-sig").splitlines()
     checked = read_json("coordinates.json")
     photos = read_json("photo-cache.json")
+    galleries = read_json("recommendation-galleries.json")
+    assert len(galleries) == 60
     haunted = read_json("haunted-history.json")
     assert set(haunted) == {dest[0] for dest in DESTS}
     sections = re.split(r"^## ", guide, flags=re.M)[1:]
@@ -45,9 +47,14 @@ def build():
             assert sources
             pins = [dict(name=name, **checked[name]) for name in names]
             assert all(-90 <= p["lat"] <= 90 and -180 <= p["lon"] <= 180 and p["source"] for p in pins)
+            gallery = galleries[10 * index + rank - 1]
+            assert gallery["url"].startswith("https://")
+            assert len(gallery["photos"]) >= 3
+            assert len({photo["credit"] for photo in gallery["photos"]}) == len(gallery["photos"])
+            assert all((ROOT / "dist" / photo["src"].lstrip("/")).is_file() for photo in gallery["photos"])
             items.append(dict(rank=rank, name=raw_name.removeprefix("◇ "), description=description,
                 quiet=raw_name.startswith("◇ "), dayTrip=rank in DAY_TRIPS.get(slug, set()),
-                sources=sources, pins=pins))
+                sources=sources, pins=pins, gallery=gallery))
         assert [item["rank"] for item in items] == list(range(1,11)), city
         plan = next((line for line in content.splitlines() if line.startswith("For your **three days")), None)
         hero = photos[slug]

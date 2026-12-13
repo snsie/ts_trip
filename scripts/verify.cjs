@@ -52,6 +52,23 @@ async function checkLocal(page, stop) {
   await page.getByRole('heading', { name: stop.city, exact: true, level: 1 }).waitFor();
   await verifyImages(page, '.hero img', 1);
   assert.equal(await page.locator('.recommendation:visible').count(), 10);
+  const photos = page.locator('.photo-strip img');
+  const photoCount = stop.items.reduce((total, item) => total + item.gallery.photos.length, 0);
+  assert.equal(await photos.count(), photoCount);
+  await photos.evaluateAll(async images => {
+    for (const image of images) {
+      if (!image.alt || image.loading !== 'lazy') throw new Error('Gallery photo missing alt text or lazy loading');
+      image.loading = 'eager';
+    }
+    await Promise.all(images.map(image => image.decode()));
+  });
+  for (const item of stop.items) {
+    const card = page.locator(`#place-${item.rank}`);
+    assert.ok(await card.locator('.photo-strip img').count() >= 3);
+    assert.equal(await card.getByRole('link', { name: 'View online gallery' }).getAttribute('href'), item.gallery.url);
+    assert.equal(await card.locator('.gallery-actions details li').count(), item.gallery.photos.length);
+  }
+
   assert.equal(await page.locator('.place-pin').count(), stop.items.flatMap(item => item.pins).length);
   assert.equal(await page.locator('.leaflet-control-attribution').getByRole('link', { name: 'OpenStreetMap' }).count(), 1);
   if (stop.id === 'switzerland') {
@@ -64,8 +81,6 @@ async function checkLocal(page, stop) {
   assert.deepEqual(await page.locator('.recommendation:visible').evaluateAll(cards => cards.map(card => Number(card.dataset.item))), quiet.map(item => item.rank));
   assert.equal(await page.locator('.place-pin').count(), quiet.flatMap(item => item.pins).length);
   assert.equal(await page.locator('.place-pin.quiet-pin').count(), quiet.flatMap(item => item.pins).length);
-  await verifyImages(page, `.recommendation[data-item="${stop.quietRank}"] img`, 1);
-  assert.match(await page.locator(`#place-${stop.quietRank} figcaption`).innerText(), /CC|Public domain/);
   await quietInput.uncheck();
 
   for (const item of stop.items) {
@@ -185,7 +200,7 @@ async function main() {
       for (const stop of stops) await checkHaunted(page, stop);
       await checkTripMap(page, stops);
       assert.deepEqual(errors, [], 'No uncaught browser exceptions');
-      console.log(`${name}: 6 destinations, 60 card-to-pin round trips, ${pinCount} pins, 21 quieter picks, trip map, images, haunted history tabs, and navigation passed`);
+      console.log(`${name}: 6 destinations, 60 card-to-pin round trips, ${pinCount} pins, 21 quieter picks, trip map, all photo galleries, haunted history tabs, and navigation passed`);
       await page.close();
     }
   } finally {

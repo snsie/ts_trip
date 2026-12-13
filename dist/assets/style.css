@@ -176,3 +176,15 @@ select{color:var(--ink);background:var(--white);border:1px solid #a9bdb1;border-
 .haunted-links{margin-top:auto;padding-top:3px;display:flex;gap:6px 14px;flex-wrap:wrap}
 .haunted-links a{color:var(--green);font-weight:700;font-size:14px;text-underline-offset:3px}
 @media(max-width:650px){.haunted-grid{grid-template-columns:1fr}.haunted-page{padding-block:29px 37px}.haunted-card{padding:16px}}
+
+.place-photos{margin:0 18px 15px}
+.photo-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.photo-strip a{display:block;border-radius:5px;overflow:hidden;background:#e3e8df;aspect-ratio:4/3}
+.photo-strip img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.photo-strip a:hover img{transform:scale(1.045)}
+.gallery-actions{display:flex;align-items:baseline;gap:8px 15px;flex-wrap:wrap;margin-top:7px;font-size:13px;color:var(--green)}
+.gallery-actions>a{font-weight:700}
+.gallery-actions summary{color:var(--muted)}
+.gallery-actions ol{padding-left:18px;margin:6px 0 0;overflow-wrap:anywhere}
+.gallery-actions li+li{margin-top:5px}
+@media(max-width:720px){.place-photos{margin-inline:14px}.photo-strip{gap:5px}}

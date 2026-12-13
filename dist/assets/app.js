@@ -43,14 +43,24 @@ function mapPanel() {
 function toggle() {
   return '<label class="filter"><input id="quiet-only" type="checkbox"> Quieter picks only</label>';
 }
+function photoGallery(item) {
+  const gallery = item.gallery;
+  if (!gallery) return '';
+  return '<section class="place-photos" aria-label="Photos of ' + esc(item.name) + '">' +
+    '<div class="photo-strip">' + gallery.photos.map(photo =>
+      '<a href="' + esc(photo.credit) + '" target="_blank" rel="noopener" aria-label="Open photograph: ' + esc(photo.alt) + '">' +
+      image(photo) + '</a>').join('') + '</div>' +
+    '<div class="gallery-actions"><a href="' + esc(gallery.url) + '" target="_blank" rel="noopener">View online gallery</a>' +
+    '<details><summary>Photo credits</summary><ol>' +
+    gallery.photos.map(photo => '<li><span>' + esc(photo.title) + '</span><br>' + credit(photo) + '</li>').join('') +
+    '</ol></details></div></section>';
+}
 function recommendation(item) {
-  const popularRank = {scotland:1, england:1, switzerland:4, czechia:2, poland:2, italy:1};
-  const photo = destination.quietRank === item.rank ? destination.quietPhoto : item.rank === popularRank[destination.id] ? destination.hero : null;
   return '<article class="recommendation" id="' + cardId(item) + '" tabindex="-1" data-item="' + item.rank + '" data-quiet="' + item.quiet + '">' +
     '<div class="rec-body"><div class="rank">' + String(item.rank).padStart(2,'0') + '</div><div class="rec-text"><div class="badges">' + badge(item) + '</div><h3>' + esc(item.name) + '</h3><p>' + decorate(item.description) + '</p>' +
     (item.pins.length > 1 ? '<p class="stops"><strong>Start:</strong> ' + esc(item.pins[0].name) + ' <span>·</span> ' + item.pins.slice(1).map(pin => esc(pin.name)).join(' · ') + '</p>' : item.pins[0].name !== item.name ? '<p class="stops"><strong>Map point:</strong> ' + esc(item.pins[0].name) + '</p>' : '') +
     '<div class="rec-actions"><button type="button" data-show="' + destination.id + ':' + item.rank + '">' + icon('pin') + ' Show on map</button>' +
-    item.sources.map(source => '<a href="' + esc(source.url) + '" target="_blank" rel="noopener">' + esc(source.label) + '</a>').join('') + '</div></div></div>' + (photo ? '<figure>' + image(photo, false, true) + '<figcaption>' + credit(photo) + '</figcaption></figure>' : '') + '</article>';
+    item.sources.map(source => '<a href="' + esc(source.url) + '" target="_blank" rel="noopener">' + esc(source.label) + '</a>').join('') + '</div></div></div>' + photoGallery(item) + '</article>';
 }
 function local() {
   const next = destinations[destinations.indexOf(destination) + 1];

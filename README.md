@@ -23,3 +23,5 @@ python scripts/build.py
 The place names in scripts/places.txt match the guide’s rankings in trip order. In a multi-stop entry, the first pin is the starting point. scripts/coordinates.json stores the checked coordinates and their provenance. scripts/photo-cache.json stores each image’s source, license, author and alternative text. The site publishes photo credits in its footer.
 
 The Haunted history tabs use scripts/haunted-history.json for sourced visits, local folklore, and transport information. Rebuild after editing any entry.
+
+The original recommendations use scripts/recommendation-galleries.json for the online gallery links and image credits. The WebP thumbnails live in dist/assets/galleries. Rebuild after updating a gallery.
