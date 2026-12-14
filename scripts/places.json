@@ -1,0 +1,3107 @@
+{
+  "Edinburgh Castle": {
+    "city": "scotland",
+    "pins": [
+      "Edinburgh Castle"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Edinburgh Castle",
+      "Views of Edinburgh Castle"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "VisitScotland",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Explore the Royal Mile and its closes": {
+    "city": "scotland",
+    "pins": [
+      "Royal Mile",
+      "St Giles’ Cathedral"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Royal Mile",
+      "St Giles' Cathedral"
+    ],
+    "guides": [
+      "Rick Steves",
+      "Lonely Planet"
+    ]
+  },
+  "National Museum of Scotland": {
+    "city": "scotland",
+    "pins": [
+      "National Museum of Scotland"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Interior of the National Museum of Scotland",
+      "National Museum of Scotland"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "VisitScotland",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out"
+    ]
+  },
+  "Palace of Holyroodhouse and the Scottish Parliament": {
+    "city": "scotland",
+    "pins": [
+      "Palace of Holyroodhouse",
+      "Scottish Parliament Building"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Palace of Holyroodhouse",
+      "search:Scottish Parliament Building Edinburgh"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "VisitScotland",
+      "Lonely Planet",
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "Hike Arthur’s Seat": {
+    "city": "scotland",
+    "pins": [
+      "Holyrood Park Education Centre",
+      "Arthur’s Seat"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Arthur's Seat",
+      "Holyrood Park"
+    ],
+    "guides": [
+      "VisitScotland",
+      "Lonely Planet",
+      "Time Out",
+      "Rick Steves"
+    ]
+  },
+  "The Real Mary King’s Close": {
+    "city": "scotland",
+    "pins": [
+      "Real Mary King’s Close"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Mary King's Close",
+      "Edinburgh City Chambers"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "VisitScotland",
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Scottish National Gallery and Princes Street Gardens": {
+    "city": "scotland",
+    "pins": [
+      "Scottish National Gallery",
+      "Princes Street Gardens"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of the Scottish National Gallery",
+      "Princes Street Gardens"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out"
+    ]
+  },
+  "Rosslyn Chapel": {
+    "city": "scotland",
+    "pins": [
+      "Rosslyn Chapel",
+      "Roslin Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Rosslyn Chapel",
+      "Roslin Glen"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Lonely Planet",
+      "Rick Steves",
+      "On the Luce"
+    ]
+  },
+  "The Kelpies and the Falkirk Wheel": {
+    "city": "scotland",
+    "pins": [
+      "The Kelpies",
+      "Falkirk Wheel"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "The Kelpies",
+      "Falkirk Wheel"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "On the Luce"
+    ]
+  },
+  "Stirling Castle and the Wallace Monument": {
+    "city": "scotland",
+    "pins": [
+      "Stirling Castle",
+      "National Wallace Monument"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Stirling Castle",
+      "search:National Wallace Monument"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "On the Luce"
+    ]
+  },
+  "Camera Obscura and World of Illusions": {
+    "city": "scotland",
+    "pins": [
+      "Camera Obscura and World of Illusions"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Camera Obscura (Edinburgh)"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "VisitScotland",
+      "Rick Steves"
+    ]
+  },
+  "Linlithgow Palace": {
+    "city": "scotland",
+    "pins": [
+      "Linlithgow Palace"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Linlithgow Palace"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Lonely Planet",
+      "Time Out"
+    ]
+  },
+  "Calton Hill": {
+    "city": "scotland",
+    "pins": [
+      "Calton Hill"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Calton Hill",
+      "Views from Calton Hill"
+    ],
+    "guides": [
+      "VisitScotland",
+      "Rick Steves"
+    ]
+  },
+  "Walk the Water of Leith from Dean Village to Stockbridge": {
+    "city": "scotland",
+    "pins": [
+      "Dean Village",
+      "Stockbridge"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Dean Village",
+      "Stockbridge, Edinburgh"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Glasgow: Kelvingrove and the Cathedral": {
+    "city": "scotland",
+    "pins": [
+      "Kelvingrove Art Gallery and Museum",
+      "Glasgow Cathedral"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Glasgow Cathedral",
+      "Kelvingrove Art Gallery and Museum"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "On the Luce"
+    ]
+  },
+  "St Andrews": {
+    "city": "scotland",
+    "pins": [
+      "St Andrews Cathedral",
+      "St Andrews Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:St Andrews Cathedral ruins",
+      "search:West Sands St Andrews beach"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "On the Luce"
+    ]
+  },
+  "South Queensferry, the Forth Bridge and Inchcolm Island": {
+    "city": "scotland",
+    "pins": [
+      "Hawes Pier",
+      "Forth Bridge",
+      "Inchcolm Abbey"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Forth Bridge",
+      "Inchcolm Abbey"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Time Out",
+      "On the Luce"
+    ]
+  },
+  "North Berwick and Tantallon Castle": {
+    "city": "scotland",
+    "pins": [
+      "Scottish Seabird Centre",
+      "Tantallon Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Tantallon Castle",
+      "North Berwick",
+      "Bass Rock"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Time Out",
+      "On the Luce"
+    ]
+  },
+  "Culross": {
+    "city": "scotland",
+    "pins": [
+      "Culross Palace",
+      "Culross Abbey"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Culross",
+      "Culross Palace"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out"
+    ]
+  },
+  "Royal Yacht Britannia": {
+    "city": "scotland",
+    "pins": [
+      "Royal Yacht Britannia"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "HMY Britannia (ship, 1953)"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Rick Steves"
+    ]
+  },
+  "Victoria Street and Greyfriars Kirkyard": {
+    "city": "scotland",
+    "pins": [
+      "Victoria Street",
+      "Greyfriars Kirkyard"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Victoria Street, Edinburgh",
+      "Greyfriars Kirkyard"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Scott Monument": {
+    "city": "scotland",
+    "pins": [
+      "Scott Monument"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Scott Monument"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Rick Steves"
+    ]
+  },
+  "Royal Botanic Garden": {
+    "city": "scotland",
+    "pins": [
+      "Royal Botanic Garden Edinburgh"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Glasshouse, Royal Botanic Garden Edinburgh",
+      "Royal Botanic Garden Edinburgh"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Lonely Planet"
+    ]
+  },
+  "Dynamic Earth": {
+    "city": "scotland",
+    "pins": [
+      "Dynamic Earth"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Our Dynamic Earth"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "VisitScotland"
+    ]
+  },
+  "Portobello Beach": {
+    "city": "scotland",
+    "pins": [
+      "Portobello Beach"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Portobello Beach",
+      "Portobello, Edinburgh"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Time Out"
+    ]
+  },
+  "Scottish National Gallery of Modern Art": {
+    "city": "scotland",
+    "pins": [
+      "Scottish National Gallery of Modern Art"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Scottish National Gallery of Modern Art"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Lonely Planet"
+    ]
+  },
+  "Abbotsford and Melrose Abbey": {
+    "city": "scotland",
+    "pins": [
+      "Abbotsford House",
+      "Melrose Abbey"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Melrose Abbey",
+      "Abbotsford House"
+    ],
+    "guides": [
+      "Forever Edinburgh",
+      "Time Out"
+    ]
+  },
+  "Edinburgh Zoo": {
+    "city": "scotland",
+    "pins": [
+      "Edinburgh Zoo"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Edinburgh Zoo penguin",
+      "search:Edinburgh Zoo"
+    ],
+    "guides": [
+      "Forever Edinburgh"
+    ]
+  },
+  "Cramond and Cramond Island": {
+    "city": "scotland",
+    "pins": [
+      "Cramond",
+      "Cramond Island"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Cramond Island",
+      "Cramond"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Pentland Hills": {
+    "city": "scotland",
+    "pins": [
+      "Flotterstone",
+      "Pentland Hills"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Pentland Hills"
+    ],
+    "guides": [
+      "Time Out"
+    ]
+  },
+  "Craigmillar Castle": {
+    "city": "scotland",
+    "pins": [
+      "Craigmillar Castle"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Craigmillar Castle"
+    ],
+    "guides": []
+  },
+  "Duddingston and Dr Neil’s Garden": {
+    "city": "scotland",
+    "pins": [
+      "Duddingston",
+      "Dr Neil’s Garden"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Duddingston",
+      "Dr Neil's Garden"
+    ],
+    "guides": []
+  },
+  "Colinton Tunnel and Craiglockhart Dell": {
+    "city": "scotland",
+    "pins": [
+      "Colinton Tunnel",
+      "Craiglockhart Dell"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Colinton Tunnel (Scotland)",
+      "Colinton Dell"
+    ],
+    "guides": []
+  },
+  "Tower of London and Tower Bridge": {
+    "city": "england",
+    "pins": [
+      "Tower of London",
+      "Tower Bridge"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Tower of London from the River Thames",
+      "Tower Bridge",
+      "Tower of London"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "Frommer's",
+      "PlanetWare"
+    ]
+  },
+  "Westminster Abbey and Big Ben": {
+    "city": "england",
+    "pins": [
+      "Westminster Abbey",
+      "Big Ben",
+      "Westminster Bridge"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of Westminster Abbey",
+      "Elizabeth Tower",
+      "Westminster Bridge"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "Frommer's",
+      "PlanetWare"
+    ]
+  },
+  "British Museum": {
+    "city": "england",
+    "pins": [
+      "British Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of the British Museum",
+      "Great Court, British Museum"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "Frommer's",
+      "PlanetWare"
+    ]
+  },
+  "National Gallery and Covent Garden": {
+    "city": "england",
+    "pins": [
+      "National Gallery",
+      "Covent Garden"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "National Gallery, London",
+      "Covent Garden"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Frommer's",
+      "PlanetWare"
+    ]
+  },
+  "Buckingham Palace and the Changing of the Guard": {
+    "city": "england",
+    "pins": [
+      "Buckingham Palace"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of Buckingham Palace",
+      "Buckingham Palace"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "PlanetWare"
+    ]
+  },
+  "St Paul’s Cathedral": {
+    "city": "england",
+    "pins": [
+      "St Paul’s Cathedral"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of St. Paul's Cathedral",
+      "St. Paul's Cathedral"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Frommer's",
+      "PlanetWare"
+    ]
+  },
+  "Natural History Museum": {
+    "city": "england",
+    "pins": [
+      "Natural History Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of the Natural History Museum, London",
+      "Natural History Museum, London"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "Frommer's",
+      "PlanetWare"
+    ]
+  },
+  "Walk the South Bank": {
+    "city": "england",
+    "pins": [
+      "South Bank at Westminster Bridge",
+      "Tate Modern"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "South Bank",
+      "Tate Modern"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "Frommer's"
+    ]
+  },
+  "Victoria and Albert Museum": {
+    "city": "england",
+    "pins": [
+      "Victoria and Albert Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Victoria and Albert Museum building",
+      "Victoria and Albert Museum"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "Frommer's"
+    ]
+  },
+  "Take the river bus to Greenwich": {
+    "city": "england",
+    "pins": [
+      "Westminster Pier",
+      "Greenwich Pier",
+      "Greenwich Park"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Greenwich Pier",
+      "Greenwich Park"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "PlanetWare"
+    ]
+  },
+  "Oxford": {
+    "city": "england",
+    "pins": [
+      "Radcliffe Camera",
+      "Christ Church, Oxford"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Radcliffe Camera",
+      "Christ Church, Oxford"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "Windsor Castle": {
+    "city": "england",
+    "pins": [
+      "Windsor Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Exterior of Windsor Castle"
+    ],
+    "guides": [
+      "Rick Steves",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "Cambridge": {
+    "city": "england",
+    "pins": [
+      "King’s College Chapel"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "King's College Chapel, Cambridge",
+      "King's College, Cambridge"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "Bath": {
+    "city": "england",
+    "pins": [
+      "Roman Baths",
+      "Bath Abbey"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Roman Baths (Bath)",
+      "Bath Abbey"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "Churchill War Rooms": {
+    "city": "england",
+    "pins": [
+      "Churchill War Rooms"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Cabinet War Rooms"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "London Eye": {
+    "city": "england",
+    "pins": [
+      "London Eye"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:London Eye wheel"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "PlanetWare"
+    ]
+  },
+  "Canterbury Cathedral": {
+    "city": "england",
+    "pins": [
+      "Canterbury Cathedral"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Exterior of Canterbury Cathedral",
+      "Canterbury Cathedral"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "Hyde Park and Kensington Palace": {
+    "city": "england",
+    "pins": [
+      "Hyde Park",
+      "Kensington Palace"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Hyde Park, London",
+      "Kensington Palace"
+    ],
+    "guides": [
+      "Time Out",
+      "Lonely Planet",
+      "PlanetWare"
+    ]
+  },
+  "British Library": {
+    "city": "england",
+    "pins": [
+      "British Library"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "British Library - Building"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "Brighton": {
+    "city": "england",
+    "pins": [
+      "Royal Pavilion",
+      "Brighton Palace Pier"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Royal Pavilion, Brighton",
+      "Brighton Pier"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "Hampton Court Palace": {
+    "city": "england",
+    "pins": [
+      "Hampton Court Palace"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Hampton Court Palace"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves"
+    ]
+  },
+  "Kew Gardens": {
+    "city": "england",
+    "pins": [
+      "Kew Gardens"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Royal Botanic Gardens, Kew"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves"
+    ]
+  },
+  "Stonehenge": {
+    "city": "england",
+    "pins": [
+      "Stonehenge"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Views of Stonehenge"
+    ],
+    "guides": [
+      "Rick Steves",
+      "Lonely Planet"
+    ]
+  },
+  "Margate": {
+    "city": "england",
+    "pins": [
+      "Turner Contemporary"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Turner Contemporary gallery"
+    ],
+    "guides": [
+      "Time Out",
+      "Lonely Planet",
+      "VisitBritain"
+    ]
+  },
+  "See a West End show": {
+    "city": "england",
+    "pins": [
+      "London Palladium"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "London Palladium"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Highgate Cemetery": {
+    "city": "england",
+    "pins": [
+      "Highgate Cemetery"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Highgate Cemetery"
+    ],
+    "guides": [
+      "Time Out"
+    ]
+  },
+  "Dennis Severs’ House": {
+    "city": "england",
+    "pins": [
+      "Dennis Severs’ House"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Dennis Severs' House"
+    ],
+    "guides": [
+      "Time Out"
+    ]
+  },
+  "Leadenhall Market": {
+    "city": "england",
+    "pins": [
+      "Leadenhall Market"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Leadenhall Market"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Winchester": {
+    "city": "england",
+    "pins": [
+      "Winchester Cathedral"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Winchester Cathedral nave",
+      "search:Winchester Cathedral exterior"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Rochester": {
+    "city": "england",
+    "pins": [
+      "Rochester Castle",
+      "Rochester Cathedral"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Rochester Castle",
+      "Rochester Cathedral"
+    ],
+    "guides": [
+      "Time Out"
+    ]
+  },
+  "Lewes": {
+    "city": "england",
+    "pins": [
+      "Lewes Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Lewes Castle"
+    ],
+    "guides": [
+      "Time Out"
+    ]
+  },
+  "Sir John Soane’s Museum": {
+    "city": "england",
+    "pins": [
+      "Sir John Soane’s Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Soane Museum"
+    ],
+    "guides": []
+  },
+  "Leighton House": {
+    "city": "england",
+    "pins": [
+      "Leighton House"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Interior of the Leighton House Museum",
+      "Arab Hall (Leighton House Museum)",
+      "Leighton House Museum"
+    ],
+    "guides": []
+  },
+  "Eltham Palace": {
+    "city": "england",
+    "pins": [
+      "Eltham Palace"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of Eltham Palace",
+      "Eltham Palace"
+    ],
+    "guides": []
+  },
+  "Jungfraujoch": {
+    "city": "switzerland",
+    "pins": [
+      "Jungfraujoch"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Jungfraujoch"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "Rick Steves",
+      "PlanetWare",
+      "Jungfrau Railways",
+      "The Crazy Tourist",
+      "Full Suitcase"
+    ]
+  },
+  "Harder Kulm": {
+    "city": "switzerland",
+    "pins": [
+      "Harderbahn valley station",
+      "Harder Kulm"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Harder Kulm"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out Switzerland",
+      "PlanetWare",
+      "Jungfrau Railways",
+      "Full Suitcase"
+    ]
+  },
+  "St. Beatus Caves": {
+    "city": "switzerland",
+    "pins": [
+      "St. Beatus Caves"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Beatushöhlen"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "Time Out Switzerland",
+      "PlanetWare",
+      "The Crazy Tourist",
+      "Full Suitcase"
+    ]
+  },
+  "Cruise Lake Brienz": {
+    "city": "switzerland",
+    "pins": [
+      "Interlaken Ost boat landing",
+      "Brienz boat landing"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Passenger ships on Brienzersee"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Time Out Switzerland",
+      "PlanetWare",
+      "Frommer's",
+      "Full Suitcase"
+    ]
+  },
+  "Grindelwald First": {
+    "city": "switzerland",
+    "pins": [
+      "First Cliff Walk",
+      "Bachalpsee"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "First (Grindelwald)",
+      "Bachalpsee"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "PlanetWare",
+      "Jungfrau Railways",
+      "Full Suitcase"
+    ]
+  },
+  "Cruise Lake Thun": {
+    "city": "switzerland",
+    "pins": [
+      "Interlaken West boat landing",
+      "Thun boat landing"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Lake Thun"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Time Out Switzerland",
+      "PlanetWare",
+      "Full Suitcase",
+      "The Crazy Tourist"
+    ]
+  },
+  "Lauterbrunnen Valley": {
+    "city": "switzerland",
+    "pins": [
+      "Lauterbrunnen railway station",
+      "Staubbach Falls"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Staubbachfall"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "Rick Steves",
+      "Full Suitcase"
+    ]
+  },
+  "Grindelwald": {
+    "city": "switzerland",
+    "pins": [
+      "Grindelwald"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Grindelwald"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "The Crazy Tourist",
+      "Full Suitcase"
+    ]
+  },
+  "Iseltwald": {
+    "city": "switzerland",
+    "pins": [
+      "Iseltwald",
+      "Seeburg Castle, Iseltwald"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Iseltwald",
+      "Schloss Seeburg (Iseltwald)"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Time Out Switzerland",
+      "PlanetWare",
+      "Full Suitcase"
+    ]
+  },
+  "Wengen": {
+    "city": "switzerland",
+    "pins": [
+      "Wengen"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Wengen (Switzerland)"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Jungfrau Railways",
+      "The Crazy Tourist",
+      "Full Suitcase"
+    ]
+  },
+  "Mürren": {
+    "city": "switzerland",
+    "pins": [
+      "Mürren"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Buildings in Mürren"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Rick Steves",
+      "Full Suitcase"
+    ]
+  },
+  "Schilthorn and Piz Gloria": {
+    "city": "switzerland",
+    "pins": [
+      "Stechelberg",
+      "Schilthorn"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Piz Gloria",
+      "Schilthorn"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Rick Steves"
+    ]
+  },
+  "Kleine Scheidegg": {
+    "city": "switzerland",
+    "pins": [
+      "Kleine Scheidegg"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Kleine Scheidegg"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Rick Steves",
+      "Jungfrau Railways"
+    ]
+  },
+  "Trümmelbach Falls": {
+    "city": "switzerland",
+    "pins": [
+      "Trümmelbach Falls"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Trümmelbachfälle"
+    ],
+    "guides": [
+      "Rick Steves",
+      "Lonely Planet",
+      "The Crazy Tourist"
+    ]
+  },
+  "Grindelwald Glacier Canyon": {
+    "city": "switzerland",
+    "pins": [
+      "Grindelwald Glacier Canyon"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Gletscherschlucht Grindelwald"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "PlanetWare"
+    ]
+  },
+  "Giessbach Falls": {
+    "city": "switzerland",
+    "pins": [
+      "Giessbach Falls"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Giessbachfall"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Time Out Switzerland",
+      "Full Suitcase"
+    ]
+  },
+  "Thun old town and castle": {
+    "city": "switzerland",
+    "pins": [
+      "Thun Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Schloss Thun",
+      "Thun"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Full Suitcase",
+      "Time Out Switzerland"
+    ]
+  },
+  "Lucerne": {
+    "city": "switzerland",
+    "pins": [
+      "Kapellbrücke",
+      "Lion Monument"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Kapellbrücke",
+      "Löwendenkmal (Lucerne)"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet",
+      "The Crazy Tourist"
+    ]
+  },
+  "Tandem paragliding": {
+    "city": "switzerland",
+    "pins": [
+      "Höhematte landing area"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Paragliding in Interlaken"
+    ],
+    "guides": [
+      "Time Out Switzerland",
+      "Jungfrau Railways",
+      "Lonely Planet"
+    ]
+  },
+  "Spiez": {
+    "city": "switzerland",
+    "pins": [
+      "Spiez harbor"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Spiez"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "PlanetWare",
+      "Full Suitcase"
+    ]
+  },
+  "Unterseen Old Town": {
+    "city": "switzerland",
+    "pins": [
+      "Unterseen market square"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Old city of Unterseen"
+    ],
+    "guides": [
+      "Frommer's",
+      "PlanetWare",
+      "MySwitzerland"
+    ]
+  },
+  "Bern old town": {
+    "city": "switzerland",
+    "pins": [
+      "Zytglogge",
+      "BärenPark"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Old City of Bern",
+      "Zytglogge"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet"
+    ]
+  },
+  "Oeschinensee": {
+    "city": "switzerland",
+    "pins": [
+      "Oeschinen Lake"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Oeschinen Lake"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Lonely Planet"
+    ]
+  },
+  "Niesen": {
+    "city": "switzerland",
+    "pins": [
+      "Mülenen station",
+      "Niesen Kulm"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Niesen"
+    ],
+    "guides": [
+      "Time Out Switzerland",
+      "MySwitzerland"
+    ]
+  },
+  "Höheweg and the Höhematte": {
+    "city": "switzerland",
+    "pins": [
+      "Höheweg"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Höhematte Interlaken",
+      "search:Höheweg Interlaken"
+    ],
+    "guides": [
+      "Frommer's",
+      "MySwitzerland"
+    ]
+  },
+  "Brienz village": {
+    "city": "switzerland",
+    "pins": [
+      "Brunngasse, Brienz",
+      "Swiss Woodcarving Museum"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Brienz"
+    ],
+    "guides": [
+      "MySwitzerland",
+      "Full Suitcase"
+    ]
+  },
+  "Gimmelwald": {
+    "city": "switzerland",
+    "pins": [
+      "Mürren",
+      "Gimmelwald"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Gimmelwald"
+    ],
+    "guides": [
+      "Rick Steves"
+    ]
+  },
+  "Ballenberg Open-Air Museum": {
+    "city": "switzerland",
+    "pins": [
+      "Ballenberg Open-Air Museum"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Freilichtmuseum Ballenberg"
+    ],
+    "guides": [
+      "Rick Steves"
+    ]
+  },
+  "Reichenbach Falls": {
+    "city": "switzerland",
+    "pins": [
+      "Reichenbach Falls"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Reichenbach Falls",
+      "Reichenbachfall-Bahn"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Aare Gorge": {
+    "city": "switzerland",
+    "pins": [
+      "Aare Gorge"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Aareschlucht"
+    ],
+    "guides": [
+      "MySwitzerland"
+    ]
+  },
+  "Heimwehfluh": {
+    "city": "switzerland",
+    "pins": [
+      "Heimwehfluh"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Drahtseilbahn Interlaken–Heimwehfluh",
+      "Bergstation der Heimwehfluhbahn (Heimwehfluhstrasse 64, Matten bei Interlaken)"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Oberhofen Castle": {
+    "city": "switzerland",
+    "pins": [
+      "Oberhofen Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Schloss Oberhofen"
+    ],
+    "guides": [
+      "Full Suitcase"
+    ]
+  },
+  "Alpine Wildlife Park": {
+    "city": "switzerland",
+    "pins": [
+      "Alpine Wildlife Park Interlaken"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Alpenwildpark Harder"
+    ],
+    "guides": [
+      "PlanetWare",
+      "Interlaken Tourism"
+    ]
+  },
+  "Prague Castle and St. Vitus Cathedral": {
+    "city": "czechia",
+    "pins": [
+      "Prague Castle",
+      "St. Vitus Cathedral",
+      "Golden Lane"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Views of Prague Castle"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Cross Charles Bridge early": {
+    "city": "czechia",
+    "pins": [
+      "Charles Bridge"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Charles Bridge"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Old Town Square and the Astronomical Clock": {
+    "city": "czechia",
+    "pins": [
+      "Old Town Square",
+      "Prague Astronomical Clock"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Old Town Square (Prague)"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Kutná Hora": {
+    "city": "czechia",
+    "pins": [
+      "Sedlec Ossuary",
+      "St. Barbara's Church"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Sedlec Ossuary - Exterior",
+      "Sedlec Ossuary - Interior",
+      "Exterior of the Church of Saint Barbara (Kutná Hora)"
+    ],
+    "guides": [
+      "CzechTourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Karlštejn Castle": {
+    "city": "czechia",
+    "pins": [
+      "Karlštejn Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Views of Karlštejn Castle"
+    ],
+    "guides": [
+      "CzechTourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Malá Strana and Kampa Island": {
+    "city": "czechia",
+    "pins": [
+      "Malostranské Square",
+      "Kampa Island"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Malostranské náměstí (Prague)"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out"
+    ]
+  },
+  "Vyšehrad": {
+    "city": "czechia",
+    "pins": [
+      "Vyšehrad",
+      "Basilica of St. Peter and St. Paul"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Vyšehrad"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves",
+      "Time Out"
+    ]
+  },
+  "Josefov, the Jewish Quarter": {
+    "city": "czechia",
+    "pins": [
+      "Old Jewish Cemetery",
+      "Spanish Synagogue"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Jewish cemetery Prague-Josefov"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Strahov Monastery Library": {
+    "city": "czechia",
+    "pins": [
+      "Strahov Monastery"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Strahov Library Theological Hall",
+      "search:Strahov Library Philosophical Hall"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Wenceslas Square and the National Museum": {
+    "city": "czechia",
+    "pins": [
+      "Wenceslas Square",
+      "National Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Wenceslas Square"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Rick Steves",
+      "Time Out"
+    ]
+  },
+  "Wallenstein Garden": {
+    "city": "czechia",
+    "pins": [
+      "Wallenstein Palace"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Valdštejnská zahrada"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Terezín Memorial": {
+    "city": "czechia",
+    "pins": [
+      "Terezín Small Fortress",
+      "Terezín"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Small fortress (Terezín)"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "Konopiště Château": {
+    "city": "czechia",
+    "pins": [
+      "Konopiště"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Konopiště Castle"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "Petřín Hill": {
+    "city": "czechia",
+    "pins": [
+      "Petřín Hill"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Petřín"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Rick Steves"
+    ]
+  },
+  "Municipal House and the Powder Tower": {
+    "city": "czechia",
+    "pins": [
+      "Municipal House",
+      "Powder Tower"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Municipal House (Prague)",
+      "Prašná brána"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Rick Steves"
+    ]
+  },
+  "Klementinum": {
+    "city": "czechia",
+    "pins": [
+      "Clementinum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Clementinum Prague"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Rick Steves"
+    ]
+  },
+  "Loreta": {
+    "city": "czechia",
+    "pins": [
+      "Loreta"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Loreta (Prague)"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Rick Steves"
+    ]
+  },
+  "Křivoklát Castle": {
+    "city": "czechia",
+    "pins": [
+      "Křivoklát Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Křivoklát Castle"
+    ],
+    "guides": [
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "Plzeň and the Pilsner Urquell Brewery": {
+    "city": "czechia",
+    "pins": [
+      "Pilsner Urquell Brewery",
+      "Cathedral of St. Bartholomew, Plzeň"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Brewery Plzeňský Prazdroj",
+      "Cathedral of Saint Bartholomew in Plzeň"
+    ],
+    "guides": [
+      "Lonely Planet",
+      "Time Out"
+    ]
+  },
+  "Church of the Most Sacred Heart of Our Lord": {
+    "city": "czechia",
+    "pins": [
+      "Church of the Most Sacred Heart of Our Lord"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Church of the Sacred Heart (Prague-Vinohrady)",
+      "Interior of Church of the Sacred Heart (Prague-Vinohrady)"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Lonely Planet"
+    ]
+  },
+  "National Memorial to the Heroes of the Heydrich Terror": {
+    "city": "czechia",
+    "pins": [
+      "Saints Cyril and Methodius Cathedral"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Orthodox cathedral of Saints Cyril and Methodius (Prague)",
+      "Interior of the Orthodox cathedral of Saints Cyril and Methodius (Prague)",
+      "Národní památník hrdinů heydrichiády"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Rick Steves"
+    ]
+  },
+  "Mělník": {
+    "city": "czechia",
+    "pins": [
+      "Mělník Château"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Mělník zámek"
+    ],
+    "guides": [
+      "Prague City Tourism",
+      "Frommer's"
+    ]
+  },
+  "Karlovy Vary": {
+    "city": "czechia",
+    "pins": [
+      "Mill Colonnade"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Mlýnská kolonáda"
+    ],
+    "guides": [
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Lennon Wall": {
+    "city": "czechia",
+    "pins": [
+      "Lennon Wall"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "John Lennon Wall, Prague"
+    ],
+    "guides": [
+      "Prague City Tourism"
+    ]
+  },
+  "Dancing House": {
+    "city": "czechia",
+    "pins": [
+      "Dancing House"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Dancing House"
+    ],
+    "guides": [
+      "Prague City Tourism"
+    ]
+  },
+  "Letná Park": {
+    "city": "czechia",
+    "pins": [
+      "Letná Park",
+      "Prague Metronome"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Letenské sady",
+      "Prague Metronome"
+    ],
+    "guides": [
+      "Time Out"
+    ]
+  },
+  "Lidice Memorial": {
+    "city": "czechia",
+    "pins": [
+      "Lidice"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Lidice Memorial"
+    ],
+    "guides": [
+      "Frommer's"
+    ]
+  },
+  "Bohemian Paradise": {
+    "city": "czechia",
+    "pins": [
+      "Hrubá Skála",
+      "Trosky Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Trosky",
+      "Hrubá Skála Castle"
+    ],
+    "guides": [
+      "CzechTourism"
+    ]
+  },
+  "Havlíček Gardens": {
+    "city": "czechia",
+    "pins": [
+      "Havlíček Gardens"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Havlíčkovy sady (Prague)"
+    ],
+    "guides": [
+      "Lonely Planet"
+    ]
+  },
+  "Nový Svět": {
+    "city": "czechia",
+    "pins": [
+      "Nový Svět"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Nový Svět (Prague)"
+    ],
+    "guides": [
+      "Prague City Tourism"
+    ]
+  },
+  "Vrtba Garden": {
+    "city": "czechia",
+    "pins": [
+      "Vrtba Garden"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Vrtbovská zahrada"
+    ],
+    "guides": [
+      "Prague City Tourism"
+    ]
+  },
+  "Walk from the riverfront up to Karlov": {
+    "city": "czechia",
+    "pins": [
+      "Palackého náměstí",
+      "Karlov"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Palackého náměstí (Prague)"
+    ],
+    "guides": [
+      "Prague City Tourism"
+    ]
+  },
+  "Wawel Castle and Cathedral": {
+    "city": "poland",
+    "pins": [
+      "Wawel Castle",
+      "Wawel Cathedral"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of the Wawel Castle"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Main Market Square and St. Mary’s Basilica": {
+    "city": "poland",
+    "pins": [
+      "Main Market Square",
+      "Cloth Hall",
+      "St. Mary’s Basilica"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Sukiennice"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Schindler’s Factory Museum": {
+    "city": "poland",
+    "pins": [
+      "Schindler’s Factory Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Oskar Schindler's Emalia factory in Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Time Out Kraków",
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Explore Kazimierz": {
+    "city": "poland",
+    "pins": [
+      "Szeroka Street"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Szeroka Street Square in Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Time Out Kraków",
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Wieliczka Salt Mine": {
+    "city": "poland",
+    "pins": [
+      "Wieliczka Salt Mine"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Wieliczka salt mine"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Time Out Kraków",
+      "Wikivoyage",
+      "The Crazy Tourist"
+    ]
+  },
+  "Auschwitz-Birkenau Memorial": {
+    "city": "poland",
+    "pins": [
+      "Auschwitz I Visitor Services Center",
+      "Birkenau"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Auschwitz II (Birkenau)"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Wikivoyage",
+      "The Crazy Tourist"
+    ]
+  },
+  "Podgórze and Krakus Mound": {
+    "city": "poland",
+    "pins": [
+      "Ghetto Heroes Square",
+      "Krakus Mound"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Bohaterów Getta Square in Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Czartoryski Museum": {
+    "city": "poland",
+    "pins": [
+      "Czartoryski Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Czartoryski Museum"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Poland.travel",
+      "Wikivoyage"
+    ]
+  },
+  "Rynek Underground Museum": {
+    "city": "poland",
+    "pins": [
+      "Rynek Underground Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Rynek Underground permanent exhibition"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Rick Steves",
+      "Poland.travel"
+    ]
+  },
+  "Nowa Huta": {
+    "city": "poland",
+    "pins": [
+      "Plac Centralny"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Plac Centralny in Kraków"
+    ],
+    "guides": [
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "National Museum Main Building": {
+    "city": "poland",
+    "pins": [
+      "National Museum Main Building"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Building of the National Museum in Kraków",
+      "Muzeum Narodowe w Krakowie"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Poland.travel",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Wadowice": {
+    "city": "poland",
+    "pins": [
+      "John Paul II Family Home",
+      "Wadowice Basilica"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Birth house of Ioannes Paulus II"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Wikivoyage",
+      "Kraków In Your Pocket",
+      "The Crazy Tourist"
+    ]
+  },
+  "Barbican and St. Florian’s Gate": {
+    "city": "poland",
+    "pins": [
+      "St. Florian’s Gate",
+      "Kraków Barbican"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Barbakan in Kraków",
+      "Florian Gate in Kraków",
+      "St. Florian's Gate Chapel, Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Poland.travel",
+      "Wikivoyage"
+    ]
+  },
+  "Collegium Maius": {
+    "city": "poland",
+    "pins": [
+      "Collegium Maius"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Collegium Maius (Kraków)"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Frommer's",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Zakopane and Gubałówka": {
+    "city": "poland",
+    "pins": [
+      "Krupówki",
+      "Gubałówka",
+      "Kasprowy Wierch"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Gubałówka",
+      "Krupówki",
+      "Kasprowy Wierch"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Wikivoyage",
+      "The Crazy Tourist"
+    ]
+  },
+  "MOCAK Museum of Contemporary Art": {
+    "city": "poland",
+    "pins": [
+      "MOCAK"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Museum of Contemporary Art in Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Time Out Kraków",
+      "Poland.travel"
+    ]
+  },
+  "Ojców National Park and Pieskowa Skała": {
+    "city": "poland",
+    "pins": [
+      "Ojców Castle",
+      "Pieskowa Skała Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Pieskowa Skała Castle",
+      "Ojców Castle"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Kraków In Your Pocket",
+      "The Crazy Tourist"
+    ]
+  },
+  "Kalwaria Zebrzydowska": {
+    "city": "poland",
+    "pins": [
+      "Kalwaria Zebrzydowska Basilica"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Our Lady of the Angels Basilica in Kalwaria Zebrzydowska"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Wikivoyage",
+      "The Crazy Tourist"
+    ]
+  },
+  "Polish Aviation Museum": {
+    "city": "poland",
+    "pins": [
+      "Polish Aviation Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Polish Aviation Museum"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Poland.travel",
+      "Wikivoyage"
+    ]
+  },
+  "Niepołomice Royal Castle": {
+    "city": "poland",
+    "pins": [
+      "Niepołomice Royal Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Niepołomice Castle"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Wikivoyage",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Planty Park": {
+    "city": "poland",
+    "pins": [
+      "Planty Park"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Planty (Kraków, Stare Miasto)"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Poland.travel"
+    ]
+  },
+  "Basilica of St. Francis of Assisi": {
+    "city": "poland",
+    "pins": [
+      "Basilica of St. Francis"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Church of St. Francis in Kraków"
+    ],
+    "guides": [
+      "Rick Steves",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Church of Saints Peter and Paul": {
+    "city": "poland",
+    "pins": [
+      "Church of Saints Peter and Paul"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Church of Saints Peter and Paul Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Poland.travel"
+    ]
+  },
+  "Zakrzówek": {
+    "city": "poland",
+    "pins": [
+      "Zakrzówek Park"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Zakrzówek Park"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Częstochowa and Jasna Góra": {
+    "city": "poland",
+    "pins": [
+      "Jasna Góra Monastery"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Jasna Góra"
+    ],
+    "guides": [
+      "Wikivoyage",
+      "The Crazy Tourist"
+    ]
+  },
+  "Dunajec River Gorge Rafting": {
+    "city": "poland",
+    "pins": [
+      "Dunajec River Gorge",
+      "Szczawnica"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Dunajec River Gorge"
+    ],
+    "guides": [
+      "Visit Kraków (official)",
+      "The Crazy Tourist"
+    ]
+  },
+  "Stanisław Lem Experimental Garden": {
+    "city": "poland",
+    "pins": [
+      "Stanisław Lem Garden"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Ogród Doświadczeń w Krakowie"
+    ],
+    "guides": [
+      "Poland.travel",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Ogrodzieniec Castle": {
+    "city": "poland",
+    "pins": [
+      "Ogrodzieniec Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Ogrodzieniec Castle"
+    ],
+    "guides": [
+      "The Crazy Tourist",
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Galicia Jewish Museum": {
+    "city": "poland",
+    "pins": [
+      "Galicia Jewish Museum"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Galicja Museum in Kraków"
+    ],
+    "guides": [
+      "Visit Kraków (official)"
+    ]
+  },
+  "Tyniec Abbey": {
+    "city": "poland",
+    "pins": [
+      "Tyniec Abbey"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Tyniec Abbey"
+    ],
+    "guides": [
+      "Kraków In Your Pocket"
+    ]
+  },
+  "Bochnia Salt Mine": {
+    "city": "poland",
+    "pins": [
+      "Bochnia Salt Mine"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Kopalnia soli Bochnia",
+      "search:Bochnia Salt Mine"
+    ],
+    "guides": [
+      "Wikivoyage"
+    ]
+  },
+  "Lanckorona": {
+    "city": "poland",
+    "pins": [
+      "Lanckorona Market Square"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Lanckorona rynek",
+      "search:Lanckorona"
+    ],
+    "guides": [
+      "Visit Małopolska"
+    ]
+  },
+  "Colosseum, Roman Forum, and Palatine Hill": {
+    "city": "italy",
+    "pins": [
+      "Colosseum",
+      "Roman Forum",
+      "Palatine Hill"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Exterior of the Colosseum"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "PlanetWare",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Vatican Museums, Sistine Chapel, and St. Peter’s Basilica": {
+    "city": "italy",
+    "pins": [
+      "Vatican Museums",
+      "Sistine Chapel",
+      "St. Peter’s Basilica"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Vatican Museums"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "PlanetWare",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Pantheon, Piazza Navona, and Trevi Fountain": {
+    "city": "italy",
+    "pins": [
+      "Piazza Navona",
+      "Pantheon",
+      "Trevi Fountain"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Piazza Navona (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "PlanetWare",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Borghese Gallery and Villa Borghese": {
+    "city": "italy",
+    "pins": [
+      "Borghese Gallery",
+      "Pincio Terrace, Villa Borghese"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Galleria Borghese"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Castel Sant'Angelo": {
+    "city": "italy",
+    "pins": [
+      "Castel Sant'Angelo"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Castel Sant'Angelo (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Trastevere and the Janiculum": {
+    "city": "italy",
+    "pins": [
+      "Janiculum",
+      "Santa Maria in Trastevere"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Terrazza del Gianicolo"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Time Out",
+      "PlanetWare",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Tivoli: Villa d’Este and Hadrian’s Villa": {
+    "city": "italy",
+    "pins": [
+      "Villa d'Este",
+      "Hadrian's Villa"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Villa d'Este Tivoli fountain",
+      "search:Villa Adriana Canopus"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Rough Guides",
+      "Frommer's",
+      "Wikivoyage",
+      "Visit Lazio"
+    ]
+  },
+  "Ostia Antica": {
+    "city": "italy",
+    "pins": [
+      "Ostia Antica"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Ancient Roman theatre (Ostia Antica)",
+      "Decumanus maximus (Ostia antica)"
+    ],
+    "guides": [
+      "Time Out",
+      "Rick Steves",
+      "Rough Guides",
+      "Frommer's",
+      "Wikivoyage"
+    ]
+  },
+  "Capitoline Museums": {
+    "city": "italy",
+    "pins": [
+      "Capitoline Museums"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Musei Capitolini"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Spanish Steps": {
+    "city": "italy",
+    "pins": [
+      "Spanish Steps"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Trinità dei Monti (Rome) - Scalinata"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "PlanetWare",
+      "Wikivoyage"
+    ]
+  },
+  "Appian Way and the catacombs": {
+    "city": "italy",
+    "pins": [
+      "Catacombs of San Callisto",
+      "Tomb of Caecilia Metella"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Via Appia Antica (Rome)",
+      "Mausoleum of Cecilia Metella (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "National Roman Museum, Palazzo Massimo": {
+    "city": "italy",
+    "pins": [
+      "Palazzo Massimo alle Terme"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Palazzo Massimo alle Terme"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Vittoriano rooftop terrace": {
+    "city": "italy",
+    "pins": [
+      "Vittoriano"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Vittoriano (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Ara Pacis Museum": {
+    "city": "italy",
+    "pins": [
+      "Ara Pacis"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Ara Pacis"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Baths of Caracalla": {
+    "city": "italy",
+    "pins": [
+      "Baths of Caracalla"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Baths of Caracalla"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Rick Steves",
+      "Frommer's"
+    ]
+  },
+  "Castel Gandolfo and Lake Albano": {
+    "city": "italy",
+    "pins": [
+      "Castel Gandolfo",
+      "Lake Albano"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Castel Gandolfo",
+      "Lake Albano"
+    ],
+    "guides": [
+      "Time Out",
+      "Rough Guides",
+      "Wikivoyage"
+    ]
+  },
+  "Aventine Hill: the Keyhole and the Orange Garden": {
+    "city": "italy",
+    "pins": [
+      "Aventine Keyhole",
+      "Orange Garden"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Giardino degli Aranci Roma",
+      "search:Santa Sabina Aventino"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "PlanetWare",
+      "Frommer's"
+    ]
+  },
+  "Testaccio": {
+    "city": "italy",
+    "pins": [
+      "Monte Testaccio",
+      "Non-Catholic Cemetery"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Monte Testaccio",
+      "search:Pyramid of Cestius"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Campo de' Fiori and the Jewish Ghetto": {
+    "city": "italy",
+    "pins": [
+      "Campo de' Fiori",
+      "Portico of Octavia"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Campo de' Fiori",
+      "Ghetto (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Frommer's"
+    ]
+  },
+  "Centrale Montemartini": {
+    "city": "italy",
+    "pins": [
+      "Centrale Montemartini"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Centrale Montemartini (Rome) - Interior"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Time Out",
+      "Frommer's"
+    ]
+  },
+  "Anzio": {
+    "city": "italy",
+    "pins": [
+      "Port of Anzio"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Anzio porto",
+      "search:Anzio spiaggia"
+    ],
+    "guides": [
+      "Time Out",
+      "Rough Guides",
+      "Wikivoyage"
+    ]
+  },
+  "Orvieto": {
+    "city": "italy",
+    "pins": [
+      "Orvieto Cathedral"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Facade of Duomo di Orvieto",
+      "Orvieto"
+    ],
+    "guides": [
+      "Time Out",
+      "Rough Guides"
+    ]
+  },
+  "Pompeii": {
+    "city": "italy",
+    "pins": [
+      "Pompeii"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Forum (Pompeii)",
+      "Via dell'Abbondanza (Pompeii)"
+    ],
+    "guides": [
+      "Rough Guides",
+      "Wikivoyage"
+    ]
+  },
+  "Naples": {
+    "city": "italy",
+    "pins": [
+      "National Archaeological Museum, Naples",
+      "Naples Cathedral"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Naples Vesuvius bay",
+      "search:Piazza del Plebiscito Napoli"
+    ],
+    "guides": [
+      "Time Out",
+      "Wikivoyage"
+    ]
+  },
+  "Florence": {
+    "city": "italy",
+    "pins": [
+      "Florence Cathedral",
+      "Uffizi"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Santa Maria del Fiore (Florence) - Dome",
+      "Uffizi"
+    ],
+    "guides": [
+      "Time Out",
+      "Rough Guides"
+    ]
+  },
+  "Monti": {
+    "city": "italy",
+    "pins": [
+      "Rione Monti"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "search:Rione Monti Roma"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Time Out"
+    ]
+  },
+  "Frascati": {
+    "city": "italy",
+    "pins": [
+      "Villa Aldobrandini"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "search:Villa Aldobrandini Frascati",
+      "search:Frascati"
+    ],
+    "guides": [
+      "Wikivoyage",
+      "Time Out"
+    ]
+  },
+  "Capuchin Crypt": {
+    "city": "italy",
+    "pins": [
+      "Capuchin Crypt"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Capuchin crypta (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma",
+      "Frommer's"
+    ]
+  },
+  "Basilica of San Clemente": {
+    "city": "italy",
+    "pins": [
+      "Basilica of San Clemente"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "San Clemente (Rome)"
+    ],
+    "guides": [
+      "Frommer's"
+    ]
+  },
+  "Cerveteri: Banditaccia Necropolis": {
+    "city": "italy",
+    "pins": [
+      "Banditaccia Necropolis"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Tomba dei Capitelli (Banditaccia)",
+      "Banditaccia (Cerveteri)"
+    ],
+    "guides": [
+      "Wikivoyage",
+      "Visit Lazio"
+    ]
+  },
+  "Santa Severa Castle and beach": {
+    "city": "italy",
+    "pins": [
+      "Santa Severa Castle"
+    ],
+    "dayTrip": true,
+    "photoCategories": [
+      "Santa Severa Castle",
+      "Santa Severa"
+    ],
+    "guides": [
+      "Time Out",
+      "Rough Guides"
+    ]
+  },
+  "Park of the Aqueducts": {
+    "city": "italy",
+    "pins": [
+      "Park of the Aqueducts"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Parco degli Acquedotti (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma"
+    ]
+  },
+  "Quartiere Coppedè": {
+    "city": "italy",
+    "pins": [
+      "Fountain of the Frogs"
+    ],
+    "dayTrip": false,
+    "photoCategories": [
+      "Quartiere Coppedè (Rome)"
+    ],
+    "guides": [
+      "Turismo Roma"
+    ]
+  }
+}

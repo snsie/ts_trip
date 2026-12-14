@@ -188,3 +188,18 @@ select{color:var(--ink);background:var(--white);border:1px solid #a9bdb1;border-
 .gallery-actions ol{padding-left:18px;margin:6px 0 0;overflow-wrap:anywhere}
 .gallery-actions li+li{margin-top:5px}
 @media(max-width:720px){.place-photos{margin-inline:14px}.photo-strip{gap:5px}}
+.list-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filter.sort select{font:inherit;font-weight:600;border:1px solid #cddbd0;border-radius:4px;background:var(--white);padding:2px 4px}
+.distance{background:#e6edf3;color:#22435c}
+.rec-text .guides{font-size:13px}
+.haunted-page.local-layout{padding-block:42px 58px}
+.haunted-page .haunted-grid{grid-template-columns:1fr}
+.haunted-card{padding:0;overflow:hidden}
+.haunted-card:focus,.haunted-card:target{outline:2px solid #82617a;outline-offset:2px}
+.haunted-body{display:flex;flex-direction:column;gap:9px;padding:19px 22px 15px}
+.haunted-head{display:flex;align-items:center;gap:12px}
+.haunted-head .rank{color:#82617a}
+.haunted-links button{display:inline-flex;gap:5px;align-items:center;background:#f3edf2;color:#573b52;border:1px solid #dccfd9;border-radius:5px;padding:6px 8px;font-weight:700}
+.haunted-links button:hover{background:#e9dfe7}
+.haunted-pin{background:#573b52;color:#fff}
+@media(max-width:650px){.haunted-body{padding:16px 16px 12px}}

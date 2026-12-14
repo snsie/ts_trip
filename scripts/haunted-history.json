@@ -1,4 +1,4 @@
-﻿{
+{
   "scotland": [
     {
       "name": "Haunted Underground at the Blair Street Vaults",
@@ -11,6 +11,15 @@
           "label": "Mercat Tours",
           "url": "https://www.mercattours.com/tours/ghost-tours/view-tour/haunted-underground"
         }
+      ],
+      "pins": [
+        "Mercat Cross, Edinburgh"
+      ],
+      "transport": "Meet at the Mercat Cross beside St Giles’ Cathedral on the High Street, a 7-minute walk uphill from Waverley station.",
+      "photoCategories": [
+        "search:Edinburgh vaults",
+        "search:Blair Street Edinburgh",
+        "Mercat Cross, Edinburgh"
       ]
     },
     {
@@ -24,6 +33,14 @@
           "label": "Official underground tour",
           "url": "https://www.realmarykingsclose.com/experience"
         }
+      ],
+      "pins": [
+        "Real Mary King’s Close"
+      ],
+      "transport": "Entrance on Warriston’s Close off the High Street, a 5-minute walk from Waverley station via Cockburn Street.",
+      "photoCategories": [
+        "search:Mary King's Close Edinburgh underground",
+        "Edinburgh City Chambers"
       ]
     },
     {
@@ -37,6 +54,14 @@
           "label": "Forever Edinburgh’s tour guide",
           "url": "https://edinburgh.org/things-to-do/tours/ghost-and-underground-tours-in-edinburgh/"
         }
+      ],
+      "pins": [
+        "Greyfriars Kirkyard"
+      ],
+      "transport": "Walk 10 minutes from Waverley station via the Royal Mile and George IV Bridge; buses 23 and 27 stop on George IV Bridge.",
+      "photoCategories": [
+        "search:Greyfriars Kirkyard",
+        "search:Greyfriars Kirk Edinburgh graves"
       ]
     },
     {
@@ -55,6 +80,14 @@
           "label": "Coach tour from Edinburgh",
           "url": "https://www.heartofscotlandtours.co.uk/our-tours/tours-timetable/rosslyn-chapel-the-borders-and-hadrians-wall/"
         }
+      ],
+      "pins": [
+        "Waterloo Place bus stand ZE",
+        "Rosslyn Chapel"
+      ],
+      "photoCategories": [
+        "Rosslyn Chapel",
+        "search:Rosslyn Chapel interior"
       ]
     }
   ],
@@ -70,6 +103,14 @@
           "label": "Visit London’s tour listing",
           "url": "https://www.visitlondon.com/things-to-do/place/6462387-the-ghost-bus-tours"
         }
+      ],
+      "pins": [
+        "8 Northumberland Avenue"
+      ],
+      "transport": "Board at 8 Northumberland Avenue just off Trafalgar Square, a 3-minute walk from Charing Cross or Embankment stations.",
+      "photoCategories": [
+        "search:Ghost Bus Tours London",
+        "Northumberland Avenue"
       ]
     },
     {
@@ -83,6 +124,14 @@
           "label": "Museum history",
           "url": "https://oldoperatingtheatre.com/about-us/"
         }
+      ],
+      "pins": [
+        "Old Operating Theatre Museum"
+      ],
+      "transport": "9a St Thomas Street, a 2-minute walk from London Bridge station (Northern and Jubilee lines, plus National Rail).",
+      "photoCategories": [
+        "search:Old Operating Theatre Museum Southwark",
+        "search:Old Operating Theatre London"
       ]
     },
     {
@@ -101,6 +150,14 @@
           "label": "Museum travel directions",
           "url": "https://museumofthemind.org.uk/visit"
         }
+      ],
+      "pins": [
+        "Bethlem Museum of the Mind"
+      ],
+      "photoCategories": [
+        "Bethlem Royal Hospital",
+        "search:Bethlem Royal Hospital Monks Orchard",
+        "search:Bethlem Museum of the Mind"
       ]
     },
     {
@@ -119,6 +176,15 @@
           "label": "Coach tour from London",
           "url": "https://www.goldentours.com/windsor-castle-tours/windsor-castle-and-hampton-court-palace"
         }
+      ],
+      "pins": [
+        "Bulleid Way, Victoria",
+        "Hampton Court Palace"
+      ],
+      "photoCategories": [
+        "search:Hampton Court Palace Base Court",
+        "search:Hampton Court Palace Clock Court",
+        "Interior of Hampton Court Palace"
       ]
     }
   ],
@@ -134,6 +200,15 @@
           "label": "Interlaken Tourism",
           "url": "https://www.interlaken.swiss/en/experiences/poi/monastery-and-interlaken-castle"
         }
+      ],
+      "pins": [
+        "Interlaken Monastery and Castle"
+      ],
+      "transport": "Walk 8 minutes from Interlaken Ost along the Höheweg, or 15 minutes from Interlaken West.",
+      "photoCategories": [
+        "Schloss Interlaken",
+        "search:Schloss Interlaken",
+        "search:Interlaken Schlosskirche"
       ]
     },
     {
@@ -147,6 +222,16 @@
           "label": "Interlaken folklore and tradition",
           "url": "https://www.interlaken.swiss/en/planning/events/top-events/harder-potschete"
         }
+      ],
+      "pins": [
+        "Höhematte landing area",
+        "Hardermannli rock face"
+      ],
+      "transport": "View it from the Höhematte, a 10-minute walk from either Interlaken station; the Harderbahn funicular near Interlaken Ost climbs the same slope.",
+      "photoCategories": [
+        "search:Hardermannli",
+        "search:Hardermandli",
+        "Harder Kulm"
       ]
     },
     {
@@ -161,6 +246,13 @@
           "label": "Caves and bus directions",
           "url": "https://www.interlaken.swiss/en/experiences/poi/st-beatus-caves"
         }
+      ],
+      "pins": [
+        "St. Beatus Caves"
+      ],
+      "photoCategories": [
+        "Beatushöhlen",
+        "search:Beatushöhlen"
       ]
     },
     {
@@ -179,6 +271,13 @@
           "label": "Bus operator",
           "url": "https://www.stibus.ch/"
         }
+      ],
+      "pins": [
+        "Thun Castle"
+      ],
+      "photoCategories": [
+        "Schloss Thun",
+        "search:Schloss Thun Rittersaal"
       ]
     }
   ],
@@ -194,6 +293,15 @@
           "label": "Prague Underground Tours",
           "url": "https://www.prague-underground-tours.com/tours/ghosts-legends-dungeon-tour/"
         }
+      ],
+      "pins": [
+        "Prague Tours Ticket Office, Malé náměstí",
+        "Old Town Square"
+      ],
+      "transport": "Meet at the Prague Tours ticket office inside the Art Passage at Malé náměstí 11, just west of Old Town Square; Metro A Staroměstská is a 5-minute walk.",
+      "photoCategories": [
+        "Malé náměstí (Prague)",
+        "Old Town Square (Prague)"
       ]
     },
     {
@@ -207,6 +315,14 @@
           "label": "Prague City Tourism",
           "url": "https://prague.eu/en/produkt/medieval-underground-5/"
         }
+      ],
+      "pins": [
+        "Old Town Hall, Prague"
+      ],
+      "transport": "Meet inside the Old Town Hall on Old Town Square; Metro A Staroměstská or Metro A/B Můstek, each about a 5-minute walk.",
+      "photoCategories": [
+        "Interior of Old Town Hall (Prague)",
+        "Old Town Hall (Prague)"
       ]
     },
     {
@@ -220,6 +336,14 @@
           "label": "Prague City Tourism",
           "url": "https://prague.eu/en/objevujte/museum-of-prague-ghosts-and-legends-muzeum-prazskych-povesti-a-strasidel/"
         }
+      ],
+      "pins": [
+        "Museum of Prague Ghosts and Legends"
+      ],
+      "transport": "Tram 12, 15, 20, 22 or 23 to Malostranské náměstí, then a 2-minute walk down Mostecká; or about 15 minutes on foot from Old Town Square across Charles Bridge.",
+      "photoCategories": [
+        "Mostecká (Prague)",
+        "Malostranská mostecká věž"
       ]
     },
     {
@@ -228,7 +352,7 @@
       "kind": "Historic ossuary",
       "description": "Visit the Church of All Saints’ ossuary, where human remains form part of the chapel’s decoration. Allow time for the adjoining cathedral if your itinerary includes it.",
       "excursion": true,
-      "transport": "A private minivan excursion from Prague can include Sedlec and other stops in Kutná Hora.",
+      "transport": "A private minivan excursion from Prague can include Sedlec and other stops in Kutná Hora. By train, Praha hl.n. to Kutná Hora hl.n. takes about 1 hour, then it is a 12-minute walk to the ossuary.",
       "links": [
         {
           "label": "Sedlec visitor information",
@@ -238,6 +362,14 @@
           "label": "Minivan day trip from Prague",
           "url": "https://prgvans.com/day-trips/kutna-hora/"
         }
+      ],
+      "pins": [
+        "Sedlec Ossuary",
+        "Sedlec Cathedral"
+      ],
+      "photoCategories": [
+        "Sedlec Ossuary - Interior",
+        "Sedlec Ossuary - Exterior"
       ]
     }
   ],
@@ -253,6 +385,16 @@
           "label": "Walkative tour details",
           "url": "https://freewalkingtour.com/krakow/macabre-krakow/"
         }
+      ],
+      "pins": [
+        "St. Florian’s Gate",
+        "Kraków Barbican"
+      ],
+      "transport": "Meet between St. Florian's Gate and the Barbican; the nearest trams stop at Stary Kleparz and Teatr Słowackiego. It is a 5-minute walk from the Main Market Square or 10 minutes from Kraków Główny.",
+      "photoCategories": [
+        "Florian Gate in Kraków",
+        "Krzysztofory Palace in Kraków",
+        "search:Kraków Barbican Florian Gate"
       ]
     },
     {
@@ -266,6 +408,15 @@
           "label": "Wawel Castle’s dragon route",
           "url": "https://wawel.krakow.pl/en/route/looking-for-the-dragon"
         }
+      ],
+      "pins": [
+        "Smocza Jama (Dragon's Den)",
+        "Wawel Castle"
+      ],
+      "transport": "Tram to the Wawel stop, then a 5-minute walk; or about 15 minutes on foot from the Main Market Square down Grodzka and Kanonicza.",
+      "photoCategories": [
+        "Wawel Dragon Cave",
+        "Wawel Dragon monument"
       ]
     },
     {
@@ -274,7 +425,7 @@
       "kind": "Cave and royal legend",
       "description": "Local tradition says King Władysław Łokietek hid in this cave and that a spider’s web over its entrance helped conceal him. The excursion also takes in the surrounding limestone landscape.",
       "excursion": true,
-      "transport": "A private car or minibus tour from Kraków can combine the cave with other stops around Ojców.",
+      "transport": "A private car or minibus tour from Kraków can combine the cave with other stops around Ojców. On weekends in season, ZTP bus LR0 runs from Kraków (for example from the Muzeum Narodowe stop) to Ojców Zamek in about 1 hour; from there the cave is roughly a 25-minute walk.",
       "links": [
         {
           "label": "Ojców local tours",
@@ -284,6 +435,14 @@
           "label": "Minibus tour from Kraków",
           "url": "https://abpoland.com/tours/ojcow-national-park-day-tour-from-krakow"
         }
+      ],
+      "pins": [
+        "Łokietek's Cave",
+        "Ojców Castle"
+      ],
+      "photoCategories": [
+        "Wladislaus I Cave",
+        "Ojców Castle"
       ]
     }
   ],
@@ -299,6 +458,14 @@
           "label": "Dark Side City Tours",
           "url": "https://www.darksidecitytours.com/tour/rome-ghost-tour/"
         }
+      ],
+      "pins": [
+        "Campo de' Fiori"
+      ],
+      "transport": "Meet at the Giordano Bruno statue in the middle of Campo de' Fiori. Tram 8 to Arenula/Cairoli or buses 40 and 64 to Largo di Torre Argentina, then about a 5-minute walk.",
+      "photoCategories": [
+        "Campo de' Fiori",
+        "Ponte Sisto (Rome)"
       ]
     },
     {
@@ -312,6 +479,14 @@
           "label": "Turismo Roma",
           "url": "https://turismoroma.it/en/node/222"
         }
+      ],
+      "pins": [
+        "Capuchin Crypt"
+      ],
+      "transport": "Metro A to Barberini, then a 2-minute walk up Via Veneto.",
+      "photoCategories": [
+        "Capuchin crypta (Rome)",
+        "search:Capuchin Crypt Rome"
       ]
     },
     {
@@ -325,6 +500,15 @@
           "label": "Museum information",
           "url": "https://www.museodellamente.it/en/information/"
         }
+      ],
+      "pins": [
+        "Museo Laboratorio della Mente"
+      ],
+      "transport": "FL3 regional train from Roma Ostiense, Trastevere or San Pietro to Roma San Filippo Neri (about 25 minutes from San Pietro), then a 10-minute walk to Piazza Santa Maria della Pietà 5.",
+      "photoCategories": [
+        "search:Santa Maria della Pietà manicomio Roma",
+        "search:Santa Maria della Pietà padiglione",
+        "search:Santa Maria della Pietà Roma padiglione"
       ]
     },
     {
@@ -333,7 +517,7 @@
       "kind": "Etruscan burial site",
       "description": "Follow lanes between Etruscan tombs, some built to resemble houses. A guided archaeological visit can help explain what the burial chambers reveal about daily life.",
       "excursion": true,
-      "transport": "A private vehicle tour from Rome can combine Cerveteri with Ostia Antica.",
+      "transport": "A private vehicle tour from Rome can combine Cerveteri with Ostia Antica. By public transport, take Metro A to Cornelia and then a COTRAL bus to Cerveteri (about 1 hour); the necropolis is about a 25-minute walk from the town centre.",
       "links": [
         {
           "label": "Italian Ministry of Culture",
@@ -343,6 +527,13 @@
           "label": "Day tour from Rome",
           "url": "https://www.stefanorometours.com/tours/ostiaanticacerveteri/"
         }
+      ],
+      "pins": [
+        "Banditaccia Necropolis"
+      ],
+      "photoCategories": [
+        "search:Necropoli della Banditaccia",
+        "search:Cerveteri necropoli della banditaccia via sepolcrale"
       ]
     }
   ]
