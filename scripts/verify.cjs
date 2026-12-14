@@ -230,7 +230,7 @@ async function main() {
       await page.goto(base);
       const cards = page.locator('.destination-card');
       await cards.first().waitFor();
-      assert.deepEqual(await cards.evaluateAll(links => links.map(link => link.pathname)), stopIds.map(id => `/${id}/`));
+      assert.deepEqual(await cards.evaluateAll(links => links.map(link => link.href)), stopIds.map(id => `${base}/${id}/`));
       await verifyImages(page, '.destination-card img', 6);
       await verifyImages(page, '.hero img', 1);
       await checkWidth(page);
@@ -241,7 +241,7 @@ async function main() {
       await page.locator('header summary').click();
       assert.equal(await page.locator('header .menu a:visible').count(), 6);
       await page.locator('header .nav-map').click();
-      assert.equal(new URL(page.url()).pathname, '/map/');
+      assert.equal(page.url(), `${base}/map/`);
       for (const stop of stops) {
         await checkLocal(page, stop);
         console.log(`${name}: ${stop.city} passed`);
