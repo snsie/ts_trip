@@ -2,7 +2,15 @@
 
 A static travel brochure for April–May 2027. The homepage, country guides and trip map live under dist/.
 
-Every push to `main` rebuilds the guide and publishes `dist/` to [GitHub Pages](https://snsie.github.io/ts_trip/).
+[View the live travel guide on GitHub Pages](https://snsie.github.io/ts_trip/).
+
+## Publish changes
+
+1. Edit the guide or site files. Run `python scripts/build.py` from the repository root to validate the guide and regenerate its data, then preview your changes locally.
+2. Stage and commit your changes. Push them with `git push origin main`, or merge a pull request into `main`.
+3. Wait for the deployment to succeed, then open the live site to confirm your changes. [View GitHub Actions deployments](https://github.com/snsie/ts_trip/actions/workflows/pages.yml).
+
+Every push to `main` triggers GitHub Actions to rebuild the guide and publish `dist/` to GitHub Pages.
 
 ## Preview locally
 
