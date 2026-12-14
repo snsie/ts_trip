@@ -1,6 +1,6 @@
 ﻿
-@font-face{font-family:Playfair;src:url('/assets/editorial.ttf') format('truetype');font-display:swap}
-@font-face{font-family:DM Sans;src:url('/assets/body.ttf') format('truetype');font-display:swap}
+@font-face{font-family:Playfair;src:url('./editorial.ttf') format('truetype');font-display:swap}
+@font-face{font-family:DM Sans;src:url('./body.ttf') format('truetype');font-display:swap}
 :root{--paper:#f7f5ef;--white:#fffdf8;--ink:#142e2a;--muted:#4d625b;--green:#185b4b;--line:#d9dfd4;--serif:Playfair,Georgia,serif;--sans:'DM Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
 [hidden]{display:none!important}

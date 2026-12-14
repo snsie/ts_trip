@@ -198,7 +198,7 @@ async function checkTripMap(page, stops) {
   const item = stop.items[0];
   await page.getByRole('button', { name: `Show on map: ${item.name}`, exact: true }).click();
   const back = page.getByRole('link', { name: 'Go to recommendation' });
-  assert.equal(await back.getAttribute('href'), `/${stop.id}/#place-${item.rank}`);
+  assert.equal(await back.evaluate(link => link.href), `${base}/${stop.id}/#place-${item.rank}`);
   await back.click();
   await page.locator(`#place-${item.rank}`).waitFor();
   assert.equal(await page.locator(':focus').getAttribute('id'), `place-${item.rank}`);

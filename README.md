@@ -2,6 +2,8 @@
 
 A static travel brochure for April–May 2027. The homepage, country guides and trip map live under dist/.
 
+Every push to `main` rebuilds the guide and publishes `dist/` to [GitHub Pages](https://snsie.github.io/ts_trip/).
+
 ## Preview locally
 
 From the ts_trip directory, run:

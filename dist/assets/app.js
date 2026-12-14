@@ -1,6 +1,7 @@
 ﻿
-const destinations = await fetch('/assets/trip.json').then(response => response.json());
-const segment = location.pathname.split('/')[1].replace(/\.html$/, '');
+const siteRoot = new URL('../', import.meta.url).pathname;
+const destinations = await fetch(new URL('./trip.json', import.meta.url)).then(response => response.json());
+const segment = location.pathname.slice(siteRoot.length).split('/')[0].replace(/\.html$/, '');
 const destination = destinations.find(stop => stop.id === segment);
 const tripMap = segment === 'map';
 const haunted = Boolean(destination && new URLSearchParams(location.search).get('view') === 'haunted');
@@ -13,11 +14,11 @@ const icon = name => '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" hei
   compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>',
   calendar:'<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 3v5m8-5v5M4 11h16"/>'
 })[name] + '</svg>';
-const href = stop => '/' + stop.id + '/';
+const href = stop => siteRoot + stop.id + '/';
 const cardId = item => (haunted ? 'haunted-' : 'place-') + item.rank;
 const listOf = stop => haunted ? stop.haunted : stop.items;
 const credit = photo => '<a href="' + esc(photo.credit) + '" target="_blank" rel="noopener">' + esc(photo.author) + '</a> · ' + (photo.licenseUrl ? '<a href="' + esc(photo.licenseUrl) + '">' + esc(photo.license) + '</a>' : esc(photo.license)) + ' · resized';
-const image = (photo, eager = false, card = false) => photo ? '<img src="' + esc(card && photo.small || photo.src) + '" alt="' + esc(photo.alt) + '" ' + (eager ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">' : '';
+const image = (photo, eager = false, card = false) => photo ? '<img src="' + esc(siteRoot + (card && photo.small || photo.src).replace(/^\//, '')) + '" alt="' + esc(photo.alt) + '" ' + (eager ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">' : '';
 const miles = item => (item.distance < 10 ? item.distance.toFixed(1) : Math.round(item.distance)) + ' mi';
 const cityOf = item => destinations.find(stop => stop.items.includes(item) || stop.haunted.includes(item));
 const distanceBadge = item => '<span class="badge distance" title="Straight-line distance from central ' + esc(cityOf(item).city) + '">' + miles(item) + ' from centre</span>';
@@ -26,21 +27,21 @@ const decorate = text => esc(text).replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong
 const totalPlaces = destinations.reduce((sum, stop) => sum + stop.items.length, 0);
 const navigation = destinations.map(stop => '<a href="' + href(stop) + '" ' + (stop === destination ? 'aria-current="page"' : '') + '>' + stop.city + '</a>').join('');
 document.title = (destination ? (haunted ? 'Haunted history in ' : '') + destination.city + ', ' + destination.country + ' | ' : tripMap ? 'Trip Map | ' : '') + 'Edinburgh to Rome';
-document.querySelector('header').innerHTML = '<div class="nav wrap"><a class="brand" href="/">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><nav aria-label="Main navigation"><details class="menu"><summary>Destinations <span aria-hidden="true">⌄</span></summary><div>' + navigation + '</div></details><a class="nav-map" href="/map/" ' + (tripMap ? 'aria-current="page"' : '') + '>' + icon('map') + ' Trip map</a></nav></div>';
-document.querySelector('footer').innerHTML = '<div class="wrap footer-top"><a class="brand" href="/">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><p>April–May 2027</p><a href="/map/">Trip map</a></div><div class="wrap"><details class="credits"><summary>Photography credits</summary><ul>' + destinations.flatMap(stop => [stop.hero, stop.quietPhoto].filter(Boolean)).map(photo => '<li>' + esc(photo.title) + ' · ' + credit(photo) + '</li>').join('') + '</ul></details></div>';
+document.querySelector('header').innerHTML = '<div class="nav wrap"><a class="brand" href="' + siteRoot + '">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><nav aria-label="Main navigation"><details class="menu"><summary>Destinations <span aria-hidden="true">⌄</span></summary><div>' + navigation + '</div></details><a class="nav-map" href="' + siteRoot + 'map/" ' + (tripMap ? 'aria-current="page"' : '') + '>' + icon('map') + ' Trip map</a></nav></div>';
+document.querySelector('footer').innerHTML = '<div class="wrap footer-top"><a class="brand" href="' + siteRoot + '">' + icon('compass') + '<span>Edinburgh <i>to</i> Rome</span></a><p>April–May 2027</p><a href="' + siteRoot + 'map/">Trip map</a></div><div class="wrap"><details class="credits"><summary>Photography credits</summary><ul>' + destinations.flatMap(stop => [stop.hero, stop.quietPhoto].filter(Boolean)).map(photo => '<li>' + esc(photo.title) + ' · ' + credit(photo) + '</li>').join('') + '</ul></details></div>';
 
 function hero(stop) {
   return '<section class="hero ' + (stop ? 'local-hero' : 'home-hero') + '">' + image((stop || destinations[0]).hero, true) +
     '<div class="hero-shade"></div><div class="wrap hero-copy">' +
     (stop ? '<p class="eyebrow">' + stop.country + ' <span> / </span> April–May 2027</p><h1>' + stop.city + '</h1><p class="hero-intro">' + stop.intro + '</p><div class="hero-actions">' + (haunted ? '<a class="button primary" href="#haunted-history">Browse haunted history</a><a class="button ghost" href="' + href(stop) + '">City guide</a>' : '<a class="button primary" href="#recommendations">Explore the guide</a><a class="button ghost" href="#local-map">' + icon('map') + ' Local map</a>') + '</div>' :
-      '<p class="eyebrow"><span></span> A SPRING JOURNEY THROUGH EUROPE</p><h1>Edinburgh <em>to</em><br> Rome</h1><p class="hero-intro">Six destinations, from Scotland’s capital to the heart of Italy. Explore ' + totalPlaces + ' places to visit in and around each city.</p><div class="hero-actions"><a class="button primary" href="#destinations">Explore destinations</a><a class="button ghost" href="/map/">' + icon('map') + ' Open trip map</a></div>') +
+      '<p class="eyebrow"><span></span> A SPRING JOURNEY THROUGH EUROPE</p><h1>Edinburgh <em>to</em><br> Rome</h1><p class="hero-intro">Six destinations, from Scotland’s capital to the heart of Italy. Explore ' + totalPlaces + ' places to visit in and around each city.</p><div class="hero-actions"><a class="button primary" href="#destinations">Explore destinations</a><a class="button ghost" href="' + siteRoot + 'map/">' + icon('map') + ' Open trip map</a></div>') +
     '</div><span class="photo-tag">' + icon('pin') + ' ' + (stop || destinations[0]).city + ', ' + (stop || destinations[0]).country + '</span></section>';
 }
 function home() {
   return hero() + '<div class="trip-summary wrap"><span>' + icon('calendar') + ' April–May 2027</span><span>' + icon('pin') + ' 6 destinations</span><span>' + icon('compass') + ' ' + totalPlaces + ' recommendations</span></div>' +
     '<section id="destinations" class="wrap destination-section"><div class="section-heading"><div><p class="eyebrow">THE ROUTE</p><h2>Explore the destinations</h2></div><p>Follow the trip in order, or choose a city to see what’s nearby.</p></div><div class="destination-grid">' +
       destinations.map(stop => '<a class="destination-card" href="' + href(stop) + '">' + image(stop.hero, false, true) + '<div class="destination-shade"></div><div class="destination-caption"><span>' + stop.country + '</span><h3>' + stop.city + '</h3></div></a>').join('') +
-    '</div></section><section class="map-banner wrap"><div><p class="eyebrow">PLAN TOGETHER</p><h2>See the whole trip on a map</h2><p>Find places close to each other and see which outings take you beyond the city.</p></div><a class="button primary" href="/map/">' + icon('map') + ' Open trip map</a></section>';
+    '</div></section><section class="map-banner wrap"><div><p class="eyebrow">PLAN TOGETHER</p><h2>See the whole trip on a map</h2><p>Find places close to each other and see which outings take you beyond the city.</p></div><a class="button primary" href="' + siteRoot + 'map/">' + icon('map') + ' Open trip map</a></section>';
 }
 function mapPanel() {
   return '<div id="map-panel" tabindex="-1" role="region" aria-label="' + (destination ? destination.city : 'Full trip') + ' interactive map"></div><p class="map-note">' + (haunted ? 'Numbered pins match the haunted places listed.' : '◇ Quieter pick <span>·</span> Numbered pins match the guide rankings.') + '</p>';
@@ -83,7 +84,7 @@ function local() {
   return '<section class="wrap local-layout" id="recommendations"><div><p class="eyebrow">THE GUIDE</p><h2>Things to do in and around ' + destination.city + '</h2><div class="list-controls">' + toggle() + sorter() + '</div>' + '<p id="result-count" aria-live="polite"></p>' +
   (destination.plan ? '<aside class="plan"><h3>Three days based in Interlaken</h3><p>' + decorate(destination.plan) + '</p></aside>' : '') +
   '<div class="recommendations">' + destination.items.map(recommendation).join('') + '</div></div><aside class="local-map" id="local-map"><p class="eyebrow">EXPLORE BY LOCATION</p><h2>' + destination.city + ' map</h2>' + mapPanel() + '</aside></section>' +
-  '<div class="wrap next-stop"><a href="/#destinations">All destinations</a>' + (next ? '<a href="' + href(next) + '">Next stop · ' + next.city + '</a>' : '<a href="/map/">Trip map</a>') + '</div>';
+  '<div class="wrap next-stop"><a href="' + siteRoot + '#destinations">All destinations</a>' + (next ? '<a href="' + href(next) + '">Next stop · ' + next.city + '</a>' : '<a href="' + siteRoot + 'map/">Trip map</a>') + '</div>';
 }
 function cityTabs() {
   const url = href(destination);
