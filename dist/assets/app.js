@@ -1,4 +1,5 @@
-﻿
+import { manageLocations } from './added-locations.js';
+
 const siteRoot = new URL('../', import.meta.url).pathname;
 const destinations = await fetch(new URL('./trip.json', import.meta.url)).then(response => response.json());
 const segment = location.pathname.slice(siteRoot.length).split('/')[0].replace(/\.html$/, '');
@@ -15,7 +16,9 @@ const icon = name => '<svg aria-hidden="true" viewBox="0 0 24 24" width="19" hei
   calendar:'<rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 3v5m8-5v5M4 11h16"/>'
 })[name] + '</svg>';
 const href = stop => siteRoot + stop.id + '/';
-const cardId = item => (haunted ? 'haunted-' : 'place-') + item.rank;
+const keyOf = item => item.added ? item.id : item.rank;
+const cardId = item => (item.added ? 'added-' : haunted ? 'haunted-' : 'place-') + keyOf(item);
+const addLocationButton = '<button type="button" class="button add-location" data-add-location>+ Add location</button>';
 const listOf = stop => haunted ? stop.haunted : stop.items;
 const credit = photo => '<a href="' + esc(photo.credit) + '" target="_blank" rel="noopener">' + esc(photo.author) + '</a> · ' + (photo.licenseUrl ? '<a href="' + esc(photo.licenseUrl) + '">' + esc(photo.license) + '</a>' : esc(photo.license)) + ' · resized';
 const image = (photo, eager = false, card = false) => photo ? '<img src="' + esc(siteRoot + (card && photo.small || photo.src).replace(/^\//, '')) + '" alt="' + esc(photo.alt) + '" ' + (eager ? 'fetchpriority="high"' : 'loading="lazy"') + ' decoding="async">' : '';
@@ -44,7 +47,7 @@ function home() {
     '</div></section><section class="map-banner wrap"><div><p class="eyebrow">PLAN TOGETHER</p><h2>See the whole trip on a map</h2><p>Find places close to each other and see which outings take you beyond the city.</p></div><a class="button primary" href="' + siteRoot + 'map/">' + icon('map') + ' Open trip map</a></section>';
 }
 function mapPanel() {
-  return '<div id="map-panel" tabindex="-1" role="region" aria-label="' + (destination ? destination.city : 'Full trip') + ' interactive map"></div><p class="map-note">' + (haunted ? 'Numbered pins match the haunted places listed.' : '◇ Quieter pick <span>·</span> Numbered pins match the guide rankings.') + '</p>';
+  return '<div id="map-panel" tabindex="-1" role="region" aria-label="' + (destination ? destination.city : 'Full trip') + ' interactive map"></div><p class="map-note">' + (haunted ? 'Numbered pins match the haunted places listed.' : '◇ Quieter pick <span>·</span> + Added location <span>·</span> Numbered pins match the guide rankings.') + '</p>';
 }
 function toggle() {
   return '<label class="filter"><input id="quiet-only" type="checkbox"> Quieter picks only</label>';
@@ -81,9 +84,9 @@ function recommendation(item) {
 }
 function local() {
   const next = destinations[destinations.indexOf(destination) + 1];
-  return '<section class="wrap local-layout" id="recommendations"><div><p class="eyebrow">THE GUIDE</p><h2>Things to do in and around ' + destination.city + '</h2><div class="list-controls">' + toggle() + sorter() + '</div>' + '<p id="result-count" aria-live="polite"></p>' +
+  return '<section class="wrap local-layout" id="recommendations"><div><p class="eyebrow">THE GUIDE</p><h2>Things to do in and around ' + destination.city + '</h2><div class="list-controls">' + toggle() + sorter() + addLocationButton + '</div>' + '<p id="result-count" aria-live="polite"></p>' +
   (destination.plan ? '<aside class="plan"><h3>Three days based in Interlaken</h3><p>' + decorate(destination.plan) + '</p></aside>' : '') +
-  '<div class="recommendations">' + destination.items.map(recommendation).join('') + '</div></div><aside class="local-map" id="local-map"><p class="eyebrow">EXPLORE BY LOCATION</p><h2>' + destination.city + ' map</h2>' + mapPanel() + '</aside></section>' +
+  '<section id="added-locations" aria-label="Added locations" hidden></section><div class="recommendations">' + destination.items.map(recommendation).join('') + '</div></div><aside class="local-map" id="local-map"><p class="eyebrow">EXPLORE BY LOCATION</p><h2>' + destination.city + ' map</h2>' + mapPanel() + '</aside></section>' +
   '<div class="wrap next-stop"><a href="' + siteRoot + '#destinations">All destinations</a>' + (next ? '<a href="' + href(next) + '">Next stop · ' + next.city + '</a>' : '<a href="' + siteRoot + 'map/">Trip map</a>') + '</div>';
 }
 function cityTabs() {
@@ -118,7 +121,7 @@ function hauntedHistory() {
 function fullMap() {
   return '<section class="wrap trip-map-page"><p class="eyebrow">APRIL–MAY 2027</p><h1>Trip map</h1><p class="map-intro">Choose a destination on the map or in the filter to see its recommendations.</p><div class="map-controls"><label>Destination <select id="destination-filter"><option value="">All destinations</option>' +
     destinations.map(stop => '<option value="' + stop.id + '">' + stop.city + ', ' + stop.country + '</option>').join('') +
-    '</select></label>' + toggle() + sorter() + '</div><div class="trip-map-layout"><section class="trip-places" aria-label="Recommendations"><h2>Places on the trip</h2><p id="result-count" aria-live="polite"></p><div id="trip-list"></div></section><section class="trip-map-map" aria-label="Map">' + mapPanel() + '</section></div></section>';
+    '</select></label>' + toggle() + sorter() + addLocationButton + '</div><div class="trip-map-layout"><section class="trip-places" aria-label="Recommendations"><h2>Places on the trip</h2><p id="result-count" aria-live="polite"></p><div id="trip-list"></div></section><section class="trip-map-map" aria-label="Map">' + mapPanel() + '</section></div></section>';
 }
 app.innerHTML = destination ? hero(destination) + cityTabs() + (haunted ? hauntedHistory() : local()) : tripMap ? fullMap() : home();
 
@@ -134,15 +137,53 @@ if (mapPage) {
   const markers = new Map();
   const zoomForPin = 16;
   const labelIcon = (html, kind) => L.divIcon({html, className:'map-icon ' + kind, iconSize: kind === 'city-pin' ? [100,32] : [28,28]});
-  const ordered = items => document.querySelector('#sort-order')?.value === 'distance' ? [...items].sort((a, b) => a.distance - b.distance || a.rank - b.rank) : items;
-  const listItem = (stop, item) => '<li><button type="button" data-show="' + stop.id + ':' + item.rank + '" aria-label="Show on map: ' + esc(item.name) + '">' + icon('pin') + '</button><div><a href="' + href(stop) + '#' + cardId(item) + '">' + item.rank + '. ' + esc(item.name) + '</a><div class="badges">' + badge(item) + '</div></div></li>';
+  const addedSection = document.querySelector('#added-locations');
+  const order = document.querySelector('#sort-order');
+  const ordered = items => order.value === 'distance' ? [...items].sort((a, b) => a.distance - b.distance) : items;
+  const locations = haunted ? null : manageLocations(destinations, (stopId, id) => {
+    if (id && destination && destination.id !== stopId) {
+      location.href = href(destinations.find(stop => stop.id === stopId)) + '#added-' + id;
+      return;
+    }
+    if (id) {
+      quiet.checked = false;
+      if (select) select.value = stopId;
+    }
+    refresh();
+    if (id && destination) {
+      const card = document.getElementById('added-' + id);
+      card?.scrollIntoView({block:'nearest'});
+      card?.focus({preventScroll:true});
+    }
+  });
+  const locationActions = (stop, item) =>
+    '<button type="button" data-show="' + stop.id + ':' + item.id + '">' + icon('pin') + ' Show on map</button>' +
+    '<button type="button" data-edit-location="' + stop.id + ':' + item.id + '">Edit</button>';
+  const addedCard = (stop, item) =>
+    '<article class="recommendation added-card" id="' + cardId(item) + '" tabindex="-1" data-added-card><div class="rec-body"><div class="rec-text">' +
+    '<div class="badges"><span class="badge added-badge">Added location</span><span class="badge distance">' + miles(item) + ' from centre</span></div>' +
+    '<h3>' + esc(item.name) + '</h3>' + (item.description ? '<p class="added-notes">' + esc(item.description) + '</p>' : '') +
+    '<div class="rec-actions">' + locationActions(stop, item) + '</div></div></div></article>';
+  const listItem = (stop, item) => '<li><button type="button" data-show="' + stop.id + ':' + keyOf(item) +
+    '" aria-label="Show on map: ' + esc(item.name) + '">' + icon('pin') + '</button><div><a href="' + href(stop) + '#' + cardId(item) + '">' +
+    (item.added ? '' : item.rank + '. ') + esc(item.name) + '</a><div class="badges">' +
+    (item.added ? '<span class="badge added-badge">Added location</span>' : badge(item)) + '</div></div></li>';
   function refresh() {
     overlays.clearLayers();
     markers.clear();
     const selected = destination || destinations.find(stop => stop.id === select?.value);
-    const visible = (selected ? [selected] : destinations).map(stop => [stop,listOf(stop).filter(item => !quiet?.checked || item.quiet)]);
+    const visible = (selected ? [selected] : destinations).map(stop =>
+      [stop, [...listOf(stop), ...(locations?.forStop(stop) || [])].filter(item => !quiet?.checked || item.quiet)]);
+    if (addedSection) {
+      const additions = ordered(visible[0][1].filter(item => item.added));
+      addedSection.hidden = !additions.length;
+      addedSection.innerHTML = additions.length ? '<h3>Added locations</h3><div class="added-cards">' +
+        additions.map(item => addedCard(destination, item)).join('') + '</div>' : '';
+    }
     const total = visible.reduce((sum, [,items]) => sum + items.length, 0);
-    count.textContent = total + (haunted ? ' haunted places' : quiet.checked ? ' quieter picks' : ' recommendations');
+    const addedCount = visible.reduce((sum, [,items]) => sum + items.filter(item => item.added).length, 0);
+    count.textContent = (total - addedCount) + (haunted ? ' haunted places' : quiet.checked ? ' quieter picks' : ' recommendations') +
+      (addedCount ? ' · ' + addedCount + (addedCount === 1 ? ' added location' : ' added locations') : '');
     if (tripMap) document.querySelector('#trip-list').innerHTML = visible.map(([stop, items]) => '<section><h3>' + stop.city + '</h3><ol>' + ordered(items).map(item => listItem(stop,item)).join('') + '</ol></section>').join('');
     else document.querySelectorAll('[data-item]').forEach(card => {card.hidden = Boolean(quiet?.checked) && card.dataset.quiet === 'false';});
     if (!selected) {
@@ -155,12 +196,19 @@ if (mapPage) {
     } else {
       visible.forEach(([stop, items]) => items.forEach(item => item.pins.forEach((pin,index) => {
         const target = (tripMap ? href(stop) : '') + '#' + cardId(item);
-        const marker = L.marker([pin.lat,pin.lon], {title:pin.name + ' · ' + item.rank, alt:pin.name + ' · recommendation ' + item.rank, icon:labelIcon(item.rank, haunted ? 'place-pin haunted-pin' : item.quiet ? 'place-pin quiet-pin' : 'place-pin')}).addTo(overlays);
-        marker.getElement().setAttribute('aria-label', pin.name + ', recommendation ' + item.rank);
-        marker.bindPopup('<div class="popup"><p class="popup-meta">' + stop.city + ' · No. ' + item.rank + ' · ' + (haunted ? esc(item.kind) : item.quiet ? '◇ Quieter pick' : 'Recommendation') + (item.dayTrip ? (haunted ? ' · Excursion' : ' · Day trip') : '') + ' · ' + miles(item) + ' from centre</p><strong>' + esc(pin.name) + '</strong>' +
+        const markerLabel = pin.name + (item.added ? ', added location' : ', recommendation ' + item.rank);
+        const kind = item.added ? 'place-pin added-pin' : haunted ? 'place-pin haunted-pin' : item.quiet ? 'place-pin quiet-pin' : 'place-pin';
+        const marker = L.marker([pin.lat,pin.lon], {title:markerLabel, icon:labelIcon(item.added ? '+' : item.rank, kind)}).addTo(overlays);
+        marker.getElement().setAttribute('aria-label', markerLabel);
+        const category = item.added ? 'Added location' : 'No. ' + item.rank + ' · ' +
+          (haunted ? esc(item.kind) : item.quiet ? '◇ Quieter pick' : 'Recommendation') +
+          (item.dayTrip ? (haunted ? ' · Excursion' : ' · Day trip') : '');
+        marker.bindPopup('<div class="popup"><p class="popup-meta">' + stop.city + ' · ' + category + ' · ' +
+          miles(item) + ' from centre</p><strong>' + esc(pin.name) + '</strong>' +
           (pin.name !== item.name ? '<div>' + (item.pins.length > 1 ? (index === 0 ? 'Start · ' : 'Stop ' + (index + 1) + ' · ') : '') + esc(item.name) + '</div>' : '') +
-          '<p>' + decorate(item.description) + '</p><a href="' + target + '">Go to recommendation</a></div>');
-        if (index === 0) markers.set(stop.id + ':' + item.rank, marker);
+          (item.description ? '<p>' + (item.added ? esc(item.description) : decorate(item.description)) + '</p>' : '') +
+          '<a href="' + target + '">' + (item.added ? 'Go to added location' : 'Go to recommendation') + '</a></div>');
+        if (index === 0) markers.set(stop.id + ':' + keyOf(item), marker);
       })));
     }
     const coords = selected ? visible[0][1].flatMap(item => item.pins.map(pin => [pin.lat,pin.lon])) : destinations.map(stop => stop.center);
@@ -168,12 +216,24 @@ if (mapPage) {
   }
   function jumpToCard() {
     const card = document.getElementById(location.hash.slice(1));
-    if (!destination || !card?.matches('[data-item]')) return;
+    if (!destination || !card?.matches('[data-item], [data-added-card]')) return;
     if (card.hidden && quiet) { quiet.checked = false; refresh(); }
     card.scrollIntoView({block:'start'});
     card.focus({preventScroll:true});
   }
   app.addEventListener('click', event => {
+    if (event.target.closest('[data-add-location]')) {
+      locations.open(destination || destinations.find(stop => stop.id === select?.value) || destinations[0]);
+      return;
+    }
+    const edit = event.target.closest('[data-edit-location]');
+    if (edit) {
+      const [id, key] = edit.dataset.editLocation.split(':');
+      const stop = destinations.find(stop => stop.id === id);
+      const item = locations.forStop(stop).find(item => item.id === key);
+      if (item) locations.open(stop, item);
+      return;
+    }
     const button = event.target.closest('[data-show]');
     if (!button) return;
     const key = button.dataset.show;
@@ -202,6 +262,7 @@ if (mapPage) {
     if (!lists.length) return refresh();
     const key = document.querySelector('#sort-order').value === 'distance' ? card => Number(card.dataset.distance) : () => 0;
     lists.forEach(list => [...list.children].sort((a, b) => key(a) - key(b) || a.dataset.item - b.dataset.item).forEach(card => list.append(card)));
+    if (addedSection && !addedSection.hidden) refresh();
   }
   document.querySelector('#sort-order').addEventListener('change', sortCards);
   select?.addEventListener('change', refresh);
@@ -215,12 +276,6 @@ if (mapPage) {
   });
 }
 if (!mapPage && location.hash === '#destinations') document.querySelector('#destinations').scrollIntoView();
-
-
-
-
-
-
 
 if (destination && ['#city-sections', '#haunted-history'].includes(location.hash)) {
   requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());

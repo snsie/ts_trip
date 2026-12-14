@@ -203,3 +203,28 @@ select{color:var(--ink);background:var(--white);border:1px solid #a9bdb1;border-
 .haunted-links button:hover{background:#e9dfe7}
 .haunted-pin{background:#573b52;color:#fff}
 @media(max-width:650px){.haunted-body{padding:16px 16px 12px}}
+
+.add-location{background:var(--green);color:#fff}
+.add-location:hover{background:#164437}
+#added-locations{margin:18px 0}
+#added-locations>h3{font:500 26px/1.2 var(--serif);margin:0 0 10px}
+.added-cards{display:grid;gap:10px}
+.added-badge{background:#f2e6dc;color:#65412e}
+.added-pin{background:#70442d;color:#fff;font-size:18px}
+.added-notes{white-space:pre-wrap;overflow-wrap:anywhere}
+.added-card h3,.trip-places li a{overflow-wrap:anywhere}
+.location-dialog{width:min(560px,calc(100% - 24px));max-height:calc(100dvh - 24px);padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--white);color:var(--ink);box-shadow:0 14px 54px #142e2a4d}
+.location-dialog::backdrop{background:#152c26a8}
+.location-heading{display:flex;align-items:start;justify-content:space-between;gap:8px}
+.location-heading h2{font-size:clamp(24px,5vw,36px);margin:0}
+.location-close{border:0;background:transparent;color:var(--ink);font-size:25px;line-height:1;width:34px;height:34px}
+.location-note,#location-hint{font-size:14px;color:var(--muted);margin:7px 0 12px}
+.location-dialog label{display:grid;gap:3px;font-size:14px;font-weight:700;min-width:0}
+.location-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:9px 0}
+.location-dialog input,.location-dialog textarea,.location-dialog select{width:100%;min-width:0;margin:0;padding:7px 8px;border:1px solid #acbcb1;border-radius:5px;background:var(--white);color:var(--ink);font:inherit;font-size:16px;font-weight:400}
+.location-dialog textarea{resize:vertical}
+#location-picker{height:clamp(140px,32dvh,235px);border:1px solid var(--line);border-radius:6px;cursor:crosshair;z-index:0}
+.location-actions{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+.location-delete{border:0;background:transparent;text-decoration:underline;color:#873c31;font-weight:700;padding:7px}
+#location-error{color:#873c31;font-size:14px}
+@media(max-width:520px){.location-dialog{padding:15px}.location-fields{gap:7px}}
